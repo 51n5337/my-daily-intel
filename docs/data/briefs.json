@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-18 06:11 UTC",
+  "updated_at": "2026-12-18 06:35 UTC",
   "last_model": "llama-3.3-70b-versatile",
   "topics": [
     {
@@ -30,7 +30,7 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 3,
+  "total_entries": 9,
   "entries": [
     {
       "id": "INT-20261218-E9D7E6",
@@ -49,6 +49,35 @@
       "script_words": 68,
       "url": "https://www.nationthailand.com/business/corporate/40068516",
       "domain": "nationthailand.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "llama-3.1-8b-instant",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-C7A06D",
+      "date": "2026-12-18",
+      "category": "art_festival",
+      "title": "Bangkok Pride Festival 2026 Drives Thailand’s Pride Economy ...",
+      "tldr": "May 14, 2026 · Bangkok Pride Festival 2026 is transforming Thailand’s Pride Economy through LGBTQIAN+ rights, GL Soft Power, diversity, tourism, and creative culture while advancin",
+      "brief": "May 14, 2026 · Bangkok Pride Festival 2026 is transforming Thailand’s Pride Economy through LGBTQIAN+ rights, GL Soft Power, diversity, tourism, and creative culture while advancing the country’s Road to Bangkok WorldPride 2030. SD Perspectives : Lifestyle Sustainability Media in Thailand.",
+      "takeaways": [
+        "Source: sdperspectives.com"
+      ],
+      "tags": [
+        "art_festival"
+      ],
+      "script": "Bangkok Pride Festival 2026 Drives Thailand’s Pride Economy .... May 14, 2026 · Bangkok Pride Festival 2026 is transforming Thailand’s Pride Economy through LGBTQIAN+ rights, GL Soft Power, diversity, tourism, and creative culture while advancing the country’s Road to Bangkok WorldPride 2030. SD Perspectives : Lifestyle Sustainability Media in Thailand.",
+      "script_words": 50,
+      "url": "https://www.sdperspectives.com/en/activities-en/bangkok-pride-festival-2026-pride-economy-soft-power-worldpride-2030",
+      "domain": "sdperspectives.com",
       "engine": "ddgs",
       "extract_method": "direct_http",
       "article_chars": 3500,
@@ -91,6 +120,122 @@
       }
     },
     {
+      "id": "INT-20261218-81480E",
+      "date": "2026-12-18",
+      "category": "art_festival",
+      "title": "‘Bangkok Pride Festival 2026’: Dates, events, and other ...",
+      "tldr": "May 18, 2026 · Running alongside the main Pride festivities is the return of ‘Drag Bangkok Festival 2026,’ now entering its third year in Thailand and Asia. Held under the theme ‘F",
+      "brief": "May 18, 2026 · Running alongside the main Pride festivities is the return of ‘Drag Bangkok Festival 2026,’ now entering its third year in Thailand and Asia. Held under the theme ‘From Thailand to the World,’ the month-long celebration aims to elevate Thai drag artistry on the international stage through performances, competitions, and large-scale ...",
+      "takeaways": [
+        "Source: lifestyleasia.com"
+      ],
+      "tags": [
+        "art_festival"
+      ],
+      "script": "‘Bangkok Pride Festival 2026’: Dates, events, and other .... May 18, 2026 · Running alongside the main Pride festivities is the return of ‘Drag Bangkok Festival 2026,’ now entering its third year in Thailand and Asia. Held under the theme ‘From Thailand to the World,’ the month-long celebration aims to elevate Thai drag artistry on the international stage through performances, competitions, and large-scale ...",
+      "script_words": 64,
+      "url": "https://www.lifestyleasia.com/bk/whats-on/events-whats-on/bangkok-pride-festival-2026-dates-events-parade-details-and-everything-else-to-know",
+      "domain": "lifestyleasia.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 352,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "llama-3.1-8b-instant",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-7B83EF",
+      "date": "2026-12-18",
+      "category": "rights_th",
+      "title": "Laws and gender equality in Southeast Asia: SIGI 2024 ... - OECD",
+      "tldr": "What are the structural barriers to women's empowerment and inclusive development in Southeast Asia? Building on data from the fifth edition of the SIGI, the SIGI 2024 Regional Rep",
+      "brief": "What are the structural barriers to women's empowerment and inclusive development in Southeast Asia? Building on data from the fifth edition of the SIGI, the SIGI 2024 Regional Report for Southeast Asia: Time to Care provides new evidence-based analysis on the progress and setbacks in eliminating the root causes of gender inequality in 11 countries of the region. It underscores how multiple ...",
+      "takeaways": [
+        "Source: oecd.org"
+      ],
+      "tags": [
+        "rights_th"
+      ],
+      "script": "Laws and gender equality in Southeast Asia: SIGI 2024 ... - OECD. What are the structural barriers to women's empowerment and inclusive development in Southeast Asia? Building on data from the fifth edition of the SIGI, the SIGI 2024 Regional Report for Southeast Asia: Time to Care provides new evidence-based analysis on the progress and setbacks in eliminating the root causes of gender inequality in 11 countries of the region. It underscores how multiple ...",
+      "script_words": 75,
+      "url": "https://www.oecd.org/en/publications/sigi-2024-regional-report-for-southeast-asia_7fc15e1c-en/full-report/component-7.html",
+      "domain": "oecd.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 397,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "llama-3.1-8b-instant",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-61C505",
+      "date": "2026-12-18",
+      "category": "rights_th",
+      "title": "Diversity and inclusion - South China Morning Post",
+      "tldr": "Apr 16, 2026 · Latest news and updates about diversity and inclusion in the Asia region, including topics such as gender equality, marriage equality, age and youth discrimination a",
+      "brief": "Apr 16, 2026 · Latest news and updates about diversity and inclusion in the Asia region, including topics such as gender equality, marriage equality, age and youth discrimination and LGBT+ issues.",
+      "takeaways": [
+        "Source: scmp.com"
+      ],
+      "tags": [
+        "rights_th"
+      ],
+      "script": "Diversity and inclusion - South China Morning Post. Apr 16, 2026 · Latest news and updates about diversity and inclusion in the Asia region, including topics such as gender equality, marriage equality, age and youth discrimination and LGBT+ issues.",
+      "script_words": 39,
+      "url": "https://www.scmp.com/topics/diversity-and-inclusion",
+      "domain": "scmp.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "llama-3.1-8b-instant",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-5DD231",
+      "date": "2026-12-18",
+      "category": "art_festival",
+      "title": "Bangkok Pride - Wikipedia",
+      "tldr": "Bangkok Pride Festival is an annual series of events which celebrates lesbian, gay, bisexual, transgender, queer (LGBTQ+) life in Bangkok, Thailand. [1][2] The festival culminates ",
+      "brief": "Bangkok Pride Festival is an annual series of events which celebrates lesbian, gay, bisexual, transgender, queer (LGBTQ+) life in Bangkok, Thailand. [1][2] The festival culminates in a pride parade held on Silom Road in June. The event is hosted by Naruemit Pride, the Bangkok Metropolitan Administration, and the Ministry of Tourism and Sports. [3]",
+      "takeaways": [
+        "Source: en.wikipedia.org"
+      ],
+      "tags": [
+        "art_festival"
+      ],
+      "script": "Bangkok Pride - Wikipedia. Bangkok Pride Festival is an annual series of events which celebrates lesbian, gay, bisexual, transgender, queer (LGBTQ+) life in Bangkok, Thailand. [1][2] The festival culminates in a pride parade held on Silom Road in June. The event is hosted by Naruemit Pride, the Bangkok Metropolitan Administration, and the Ministry of Tourism and Sports. [3]",
+      "script_words": 58,
+      "url": "https://en.wikipedia.org/wiki/Bangkok_Pride",
+      "domain": "en.wikipedia.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 349,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "llama-3.1-8b-instant",
+        "deterministic_pass": true
+      }
+    },
+    {
       "id": "INT-20261218-535CCB",
       "date": "2026-12-18",
       "category": "rights_th",
@@ -110,6 +255,35 @@
       "engine": "ddgs",
       "extract_method": "direct_http",
       "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "llama-3.1-8b-instant",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-0977FC",
+      "date": "2026-12-18",
+      "category": "rights_th",
+      "title": "Ship to Shore Rights South-East Asia: Gender equality ...",
+      "tldr": "For the Ship to Shore Rights South-East Asia (S2SR) programme, these commitments mean that gender equality, diversity and inclusion must be mainstreamed as cross-cutting principles",
+      "brief": "For the Ship to Shore Rights South-East Asia (S2SR) programme, these commitments mean that gender equality, diversity and inclusion must be mainstreamed as cross-cutting principles, while also being pursued through targeted measures to empower groups facing systemic disadvantage.",
+      "takeaways": [
+        "Source: ilo.org"
+      ],
+      "tags": [
+        "rights_th"
+      ],
+      "script": "Ship to Shore Rights South-East Asia: Gender equality .... For the Ship to Shore Rights South-East Asia (S2SR) programme, these commitments mean that gender equality, diversity and inclusion must be mainstreamed as cross-cutting principles, while also being pursued through targeted measures to empower groups facing systemic disadvantage.",
+      "script_words": 47,
+      "url": "https://www.ilo.org/sites/default/files/2026-09/ILO+S2SR+Gender+equality+diversity+and+inclusion+strategy+ONLINE.pdf",
+      "domain": "ilo.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 280,
       "summary_mode": "fallback",
       "delulu_check": {
         "verdict": "PASS",
