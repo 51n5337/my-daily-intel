@@ -2,8 +2,8 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-18 06:35 UTC",
-  "last_model": "llama-3.3-70b-versatile",
+  "updated_at": "2026-12-18 06:44 UTC",
+  "last_model": "openai/gpt-oss-120b",
   "topics": [
     {
       "id": "rights_th",
@@ -30,8 +30,37 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 9,
+  "total_entries": 16,
   "entries": [
+    {
+      "id": "INT-20261218-F17868",
+      "date": "2026-12-18",
+      "category": "aging_care",
+      "title": "LGBTQ Aging: The Case for Inclusive Long-term Care ...",
+      "tldr": "Jun 27, 2024 · For LGBTQ older people, remaining in the communities they call home requires access to, welcoming and inclusive long-term care services, such as independent living, ",
+      "brief": "Jun 27, 2024 · For LGBTQ older people, remaining in the communities they call home requires access to, welcoming and inclusive long-term care services, such as independent living, assisted living and skilled nursing care.",
+      "takeaways": [
+        "Source: lgbtagingcenter.org"
+      ],
+      "tags": [
+        "aging_care"
+      ],
+      "script": "LGBTQ Aging: The Case for Inclusive Long-term Care .... Jun 27, 2024 · For LGBTQ older people, remaining in the communities they call home requires access to, welcoming and inclusive long-term care services, such as independent living, assisted living and skilled nursing care.",
+      "script_words": 43,
+      "url": "https://lgbtagingcenter.org/resource/lgbtq-aging-the-case-for-inclusive-long-term-care-communities",
+      "domain": "lgbtagingcenter.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 1720,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "Brief accurately reflects source content.",
+        "judge_model": "openai/gpt-oss-20b",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261218-E9D7E6",
       "date": "2026-12-18",
@@ -58,6 +87,151 @@
         "score": 3,
         "reason": "judge_unavailable:HTTPError",
         "judge_model": "llama-3.1-8b-instant",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-E22610",
+      "date": "2026-12-18",
+      "category": "rights_th",
+      "title": "LGBTI RIGHTS - Amnesty International Thailand",
+      "tldr": "In Fiji, there was outcry by human rights groups when the authorities failed to effectively investigate the death of a transgender sex worker after she was kidnapped and violently ",
+      "brief": "In Fiji, there was outcry by human rights groups when the authorities failed to effectively investigate the death of a transgender sex worker after she was kidnapped and violently assaulted. Amnesty International Thailand participated in the march alongside Bangkok Pride, Thailand, to advocate for gender equality rights.",
+      "takeaways": [
+        "Source: amnesty.or.th"
+      ],
+      "tags": [
+        "rights_th"
+      ],
+      "script": "LGBTI RIGHTS - Amnesty International Thailand. In Fiji, there was outcry by human rights groups when the authorities failed to effectively investigate the death of a transgender sex worker after she was kidnapped and violently assaulted. Amnesty International Thailand participated in the march alongside Bangkok Pride, Thailand, to advocate for gender equality rights.",
+      "script_words": 53,
+      "url": "https://www.amnesty.or.th/en/our-work/lgbt",
+      "domain": "amnesty.or.th",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "Brief accurately reflects the source content without adding false claims.",
+        "judge_model": "openai/gpt-oss-20b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-DA1C96",
+      "date": "2026-12-18",
+      "category": "rights_th",
+      "title": "LGBTQ+ Rights in Thailand: A Timeline (1956–2026)",
+      "tldr": "Jun 19, 2026 · From decriminalisation in 1956 to marriage equality in 2025 — a verified timeline of LGBTQ+ legal milestones in Thailand, as of 2026.",
+      "brief": "Jun 19, 2026 · From decriminalisation in 1956 to marriage equality in 2025 — a verified timeline of LGBTQ+ legal milestones in Thailand, as of 2026.",
+      "takeaways": [
+        "Source: prideshow.org"
+      ],
+      "tags": [
+        "rights_th"
+      ],
+      "script": "LGBTQ+ Rights in Thailand: A Timeline (1956–2026). Jun 19, 2026 · From decriminalisation in 1956 to marriage equality in 2025 — a verified timeline of LGBTQ+ legal milestones in Thailand, as of 2026.",
+      "script_words": 33,
+      "url": "https://prideshow.org/rert/thailand-lgbtq-rights-timeline",
+      "domain": "prideshow.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "Brief accurately reflects source content",
+        "judge_model": "openai/gpt-oss-20b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-D70C28",
+      "date": "2026-12-18",
+      "category": "aging_care",
+      "title": "Checklist for Finding an LGBTQ+ Inclusive Long-Term Care ...",
+      "tldr": "The same core questions can still be asked across skilled nursing, assisted living, independent living, memory care, hospice, and other senior housing settings. In some communities",
+      "brief": "The same core questions can still be asked across skilled nursing, assisted living, independent living, memory care, hospice, and other senior housing settings. In some communities, especially rural areas or places with fewer long-term care options, you may not find a setting that checks every box. That does not mean the questions are not useful.",
+      "takeaways": [
+        "Source: lgbtagingcenter.org"
+      ],
+      "tags": [
+        "aging_care"
+      ],
+      "script": "Checklist for Finding an LGBTQ+ Inclusive Long-Term Care .... The same core questions can still be asked across skilled nursing, assisted living, independent living, memory care, hospice, and other senior housing settings. In some communities, especially rural areas or places with fewer long-term care options, you may not find a setting that checks every box. That does not mean the questions are not useful.",
+      "script_words": 64,
+      "url": "http://lgbtagingcenter.org/wp-content/uploads/sites/6/2026/07/Checklist-for-Finding-an-LGBTQ-Inclusive-Long-Term-Care-Community.pdf",
+      "domain": "lgbtagingcenter.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "openai/gpt-oss-20b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-D2E0A2",
+      "date": "2026-12-18",
+      "category": "aging_care",
+      "title": "LGBTQ+ Aging: The Case for Inclusive Long-Term Care ... - SAGE",
+      "tldr": "Feb 1, 2020 · The Long-Term Care Equality Index (LEI) is a program of SAGE and the Human Rights Campaign Foundation (HRCF). The goal of the LEI is to create a network of LTCCs acro",
+      "brief": "Feb 1, 2020 · The Long-Term Care Equality Index (LEI) is a program of SAGE and the Human Rights Campaign Foundation (HRCF). The goal of the LEI is to create a network of LTCCs across the country that are providing a welcoming home for older LGBTQ+ people.",
+      "takeaways": [
+        "Source: sageusa.org"
+      ],
+      "tags": [
+        "aging_care"
+      ],
+      "script": "LGBTQ+ Aging: The Case for Inclusive Long-Term Care ... - SAGE. Feb 1, 2020 · The Long-Term Care Equality Index (LEI) is a program of SAGE and the Human Rights Campaign Foundation (HRCF). The goal of the LEI is to create a network of LTCCs across the country that are providing a welcoming home for older LGBTQ+ people.",
+      "script_words": 58,
+      "url": "https://www.sageusa.org/resource/lgbtq-aging-the-case-for-inclusive-long-term-care-communities",
+      "domain": "sageusa.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 1599,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The brief accurately summarizes the source without adding false claims.",
+        "judge_model": "openai/gpt-oss-20b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-D12C4D",
+      "date": "2026-12-18",
+      "category": "art_festival",
+      "title": "PrideShow — Thailand's Pink Economy Business Festival",
+      "tldr": "Jun 26, 2026 · PrideShow 2026 — by the numbers Two days at BEAT Active, BITEC Bangna delivered Southeast Asia's first dedicated business-and-lifestyle platform for the LGBTIQ+ econ",
+      "brief": "Jun 26, 2026 · PrideShow 2026 — by the numbers Two days at BEAT Active, BITEC Bangna delivered Southeast Asia's first dedicated business-and-lifestyle platform for the LGBTIQ+ economy — a capital-markets ceremony, an executive summit and a public Pride festival. Here is what it added up to.",
+      "takeaways": [
+        "Source: prideshow.org"
+      ],
+      "tags": [
+        "art_festival"
+      ],
+      "script": "PrideShow — Thailand's Pink Economy Business Festival. Jun 26, 2026 · PrideShow 2026 — by the numbers Two days at BEAT Active, BITEC Bangna delivered Southeast Asia's first dedicated business-and-lifestyle platform for the LGBTIQ+ economy — a capital-markets ceremony, an executive summit and a public Pride festival. Here is what it added up to.",
+      "script_words": 54,
+      "url": "https://prideshow.org/prideshow2026",
+      "domain": "prideshow.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "Brief accurately reflects source content",
+        "judge_model": "openai/gpt-oss-20b",
         "deterministic_pass": true
       }
     },
@@ -261,6 +435,35 @@
         "score": 3,
         "reason": "judge_unavailable:HTTPError",
         "judge_model": "llama-3.1-8b-instant",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-3BD33C",
+      "date": "2026-12-18",
+      "category": "art_festival",
+      "title": "Pride Economy Thailand — LGBTQIA+ Visitor Economy",
+      "tldr": "Explore the LGBTQ+ visitor economy in Thailand: travel, festivals, conferences, wellbeing and longer stays, connecting visitor needs with services, businesses and local opportunity",
+      "brief": "Explore the LGBTQ+ visitor economy in Thailand: travel, festivals, conferences, wellbeing and longer stays, connecting visitor needs with services, businesses and local opportunity.",
+      "takeaways": [
+        "Source: prideeconomy.org"
+      ],
+      "tags": [
+        "art_festival"
+      ],
+      "script": "Pride Economy Thailand — LGBTQIA+ Visitor Economy. Explore the LGBTQ+ visitor economy in Thailand: travel, festivals, conferences, wellbeing and longer stays, connecting visitor needs with services, businesses and local opportunity.",
+      "script_words": 30,
+      "url": "https://www.prideeconomy.org/",
+      "domain": "prideeconomy.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "Brief accurately reflects source content",
+        "judge_model": "openai/gpt-oss-20b",
         "deterministic_pass": true
       }
     },
