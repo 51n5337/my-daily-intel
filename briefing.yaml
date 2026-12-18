@@ -2,11 +2,11 @@
 # Edit topics, queries, feeds, emoji badges, and hex colors here — zero code edits required.
 
 portal:
-  title: "DAILY INTEL"
-  subtitle: "Midnight Ops Feed — LLM Red-Teaming, Tech News & Emerging Trends"
+  title: "TPEA INTEL"
+  subtitle: "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care"
 
 defaults:
-  max_items: 3
+  max_items: 2
   feeds: [auto]          # Universal fallback: local SearXNG (if up) -> keyless DDGS
   badge: "📡"            # Fallback emoji when a custom topic omits badge
   palette:               # Auto-assigned in order when custom topics omit color
@@ -31,32 +31,42 @@ blocked_domains:
   - twitter.com
 
 topics:
-  - id: redteam
-    label: "RED-TEAM / SEC"
-    badge: "🛡️"
+  - id: rights_th
+    label: "RIGHTS & PRIDE"
+    badge: "🏳️‍🌈"
     color: "#ff4d6d"
-    searxng_categories: "it,science"
-    feeds: [hn, arxiv:cs.CR, auto]
+    searxng_categories: "news,general"
+    feeds: [auto]
     queries:
-      - "LLM prompt injection red teaming security"
-      - "AI agent jailbreak vulnerability MCP security"
+      - "Thailand Pride 2027 LGBTQ human rights policy"
+      - "Southeast Asia diversity inclusion equality legislation news"
 
-  - id: tech
-    label: "TECH NEWS"
-    badge: "⚡"
+  - id: art_festival
+    label: "PRIDE DISTRICT ART"
+    badge: "🎨"
     color: "#ff9f43"
-    searxng_categories: "news,it"
-    feeds: [hn, arxiv:cs.AI, auto]
+    searxng_categories: "news,general"
+    feeds: [auto]
     queries:
-      - "AI model release open source LLM"
-      - "cybersecurity developer tools tech news"
+      - "Pride District art festival community economy Thailand"
+      - "inclusive public art cultural festival civic engagement Asia"
 
-  - id: trending
-    label: "TRENDING"
-    badge: "🚀"
+  - id: social_ent
+    label: "SOCIAL ENTERPRISE"
+    badge: "☕"
     color: "#a855f7"
-    searxng_categories: "it"
-    feeds: [github, hn, auto]
+    searxng_categories: "news,general"
+    feeds: [auto]
     queries:
-      - "trending AI agent framework GitHub open source"
-      - "new developer tool LLM CLI release"
+      - "nonprofit creative space cafe gallery social enterprise model"
+      - "civil society financial sustainability community hub Thailand"
+
+  - id: aging_care
+    label: "AGING & DIGNITY"
+    badge: "🏡"
+    color: "#22d3ee"
+    searxng_categories: "news,general"
+    feeds: [auto]
+    queries:
+      - "LGBTQ inclusive aging society village long-term care"
+      - "Thailand aging society vulnerable groups dignity housing"
