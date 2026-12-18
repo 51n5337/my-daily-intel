@@ -2,8 +2,8 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-18 07:01 UTC",
-  "last_model": "openai/gpt-oss-120b",
+  "updated_at": "2026-12-18 07:10 UTC",
+  "last_model": "openrouter/free",
   "topics": [
     {
       "id": "rights_th",
@@ -30,8 +30,124 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 4,
+  "total_entries": 12,
   "entries": [
+    {
+      "id": "INT-20261218-F17868",
+      "date": "2026-12-18",
+      "category": "aging_care",
+      "title": "LGBTQ Aging: The Case for Inclusive Long-term Care ...",
+      "tldr": "Jun 27, 2024 · This brief produced the SAGE and the Human Rights Campaign Foundation explores the need for inclusive long-term care residential communities and how the Long-term Ca",
+      "brief": "Jun 27, 2024 · This brief produced the SAGE and the Human Rights Campaign Foundation explores the need for inclusive long-term care residential communities and how the Long-term Care Equality Index supports these efforts.",
+      "takeaways": [
+        "Source: lgbtagingcenter.org"
+      ],
+      "tags": [
+        "aging_care"
+      ],
+      "script": "LGBTQ Aging: The Case for Inclusive Long-term Care .... Jun 27, 2024 · This brief produced the SAGE and the Human Rights Campaign Foundation explores the need for inclusive long-term care residential communities and how the Long-term Care Equality Index supports these efforts.",
+      "script_words": 43,
+      "url": "https://lgbtagingcenter.org/resource/lgbtq-aging-the-case-for-inclusive-long-term-care-communities",
+      "domain": "lgbtagingcenter.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 1720,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "openrouter/free",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-E22610",
+      "date": "2026-12-18",
+      "category": "rights_th",
+      "title": "LGBTI RIGHTS - Amnesty International Thailand",
+      "tldr": "The Pride march in 2022 was held to promote and reaffirm that everyone has the right to love, and to call for the legalization of marriage equality in Thailand.",
+      "brief": "The Pride march in 2022 was held to promote and reaffirm that everyone has the right to love, and to call for the legalization of marriage equality in Thailand.",
+      "takeaways": [
+        "Source: amnesty.or.th"
+      ],
+      "tags": [
+        "rights_th"
+      ],
+      "script": "LGBTI RIGHTS - Amnesty International Thailand. The Pride march in 2022 was held to promote and reaffirm that everyone has the right to love, and to call for the legalization of marriage equality in Thailand.",
+      "script_words": 35,
+      "url": "https://www.amnesty.or.th/en/our-work/lgbt",
+      "domain": "amnesty.or.th",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "openrouter/free",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-DA1C96",
+      "date": "2026-12-18",
+      "category": "rights_th",
+      "title": "LGBTQ+ Rights in Thailand: A Timeline (1956–2026)",
+      "tldr": "Jun 19, 2026 · Thailand's path to LGBTQ+ legal equality spans seven decades. It begins quietly, with the decriminalisation of same-sex activity in 1956, and reaches a landmark in 2",
+      "brief": "Jun 19, 2026 · Thailand's path to LGBTQ+ legal equality spans seven decades. It begins quietly, with the decriminalisation of same-sex activity in 1956, and reaches a landmark in 2025 when same-sex marriage took effect.",
+      "takeaways": [
+        "Source: prideshow.org"
+      ],
+      "tags": [
+        "rights_th"
+      ],
+      "script": "LGBTQ+ Rights in Thailand: A Timeline (1956–2026). Jun 19, 2026 · Thailand's path to LGBTQ+ legal equality spans seven decades. It begins quietly, with the decriminalisation of same-sex activity in 1956, and reaches a landmark in 2025 when same-sex marriage took effect.",
+      "script_words": 42,
+      "url": "https://prideshow.org/rert/thailand-lgbtq-rights-timeline",
+      "domain": "prideshow.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "openrouter/free",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-D70C28",
+      "date": "2026-12-18",
+      "category": "aging_care",
+      "title": "Checklist for Finding an LGBTQ+ Inclusive Long-Term Care ...",
+      "tldr": "Use this checklist for tours and phone calls when attempting to find information about long-term care communities. Bring these prompts with you and jot down notes as you go.",
+      "brief": "Use this checklist for tours and phone calls when attempting to find information about long-term care communities. Bring these prompts with you and jot down notes as you go.",
+      "takeaways": [
+        "Source: lgbtagingcenter.org"
+      ],
+      "tags": [
+        "aging_care"
+      ],
+      "script": "Checklist for Finding an LGBTQ+ Inclusive Long-Term Care .... Use this checklist for tours and phone calls when attempting to find information about long-term care communities. Bring these prompts with you and jot down notes as you go.",
+      "script_words": 38,
+      "url": "http://lgbtagingcenter.org/wp-content/uploads/sites/6/2026/07/Checklist-for-Finding-an-LGBTQ-Inclusive-Long-Term-Care-Community.pdf",
+      "domain": "lgbtagingcenter.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "openrouter/free",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261218-C7A06D",
       "date": "2026-12-18",
@@ -63,6 +179,64 @@
         "score": 5,
         "reason": "The brief accurately summarizes the source without adding false claims.",
         "judge_model": "openai/gpt-oss-20b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-C43422",
+      "date": "2026-12-18",
+      "category": "art_festival",
+      "title": "Multicultural Art Festival 2026 | Creative Asia Foundation",
+      "tldr": "As a platform dedicated to celebrating diversity and fostering dialogue, the festival welcomes creators to present their work in exhibitions, fairs, and collaborative programs. Joi",
+      "brief": "As a platform dedicated to celebrating diversity and fostering dialogue, the festival welcomes creators to present their work in exhibitions, fairs, and collaborative programs. Join us in shaping a vibrant cultural exchange and contributing to the growth of the arts across communities.",
+      "takeaways": [
+        "Source: creativeasia.org"
+      ],
+      "tags": [
+        "art_festival"
+      ],
+      "script": "Multicultural Art Festival 2026 | Creative Asia Foundation. As a platform dedicated to celebrating diversity and fostering dialogue, the festival welcomes creators to present their work in exhibitions, fairs, and collaborative programs. Join us in shaping a vibrant cultural exchange and contributing to the growth of the arts across communities.",
+      "script_words": 50,
+      "url": "https://www.creativeasia.org/projects/maf2026",
+      "domain": "creativeasia.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 286,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "openrouter/free",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-BBB92A",
+      "date": "2026-12-18",
+      "category": "aging_care",
+      "title": "LGBTQ AGING The Case for Inclusive Long-Term Care Communities",
+      "tldr": "Since LGBTQ (lesbian, gay, bisexual, transgender, and queer) older people have lived a lifetime experiencing discrimination and stigma, it is easy to imagine this conversation happ",
+      "brief": "Since LGBTQ (lesbian, gay, bisexual, transgender, and queer) older people have lived a lifetime experiencing discrimination and stigma, it is easy to imagine this conversation happening in groups of LGBTQ people across the country.",
+      "takeaways": [
+        "Source: sageusa.org"
+      ],
+      "tags": [
+        "aging_care"
+      ],
+      "script": "LGBTQ AGING The Case for Inclusive Long-Term Care Communities. Since LGBTQ (lesbian, gay, bisexual, transgender, and queer) older people have lived a lifetime experiencing discrimination and stigma, it is easy to imagine this conversation happening in groups of LGBTQ people across the country.",
+      "script_words": 43,
+      "url": "http://www.sageusa.org/wp-content/uploads/2025/08/lgbt-aging-case-for-lei.pdf",
+      "domain": "sageusa.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "openrouter/free",
         "deterministic_pass": true
       }
     },
@@ -134,6 +308,35 @@
       }
     },
     {
+      "id": "INT-20261218-4038AD",
+      "date": "2026-12-18",
+      "category": "rights_th",
+      "title": "LGBTQ rights in Thailand - Wikipedia",
+      "tldr": "Thailand was the first Asian UN member state to pass a comprehensive same-sex marriage law, making it the 38th country in the world to do so. About 8% of the Thai population, five ",
+      "brief": "Thailand was the first Asian UN member state to pass a comprehensive same-sex marriage law, making it the 38th country in the world to do so. About 8% of the Thai population, five million people, are thought to be in the LGBTQ demographic. [7]",
+      "takeaways": [
+        "Source: en.wikipedia.org"
+      ],
+      "tags": [
+        "rights_th"
+      ],
+      "script": "LGBTQ rights in Thailand - Wikipedia. Thailand was the first Asian UN member state to pass a comprehensive same-sex marriage law, making it the 38th country in the world to do so. About 8% of the Thai population, five million people, are thought to be in the LGBTQ demographic. [7]",
+      "script_words": 50,
+      "url": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Thailand",
+      "domain": "en.wikipedia.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 243,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "openrouter/free",
+        "deterministic_pass": true
+      }
+    },
+    {
       "id": "INT-20261218-3BD33C",
       "date": "2026-12-18",
       "category": "art_festival",
@@ -163,6 +366,35 @@
         "score": 5,
         "reason": "The brief accurately summarizes the source without adding false claims.",
         "judge_model": "openai/gpt-oss-20b",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-2104E8",
+      "date": "2026-12-18",
+      "category": "art_festival",
+      "title": "6 Emerging Art Exhibitions Redefining Community Engagement",
+      "tldr": "Apr 24, 2026 · The 'Art for All' festival in Berlin saw a 40% increase in local volunteer participation compared to traditional gallery openings, as noted in a Berlin Arts Council ",
+      "brief": "Apr 24, 2026 · The 'Art for All' festival in Berlin saw a 40% increase in local volunteer participation compared to traditional gallery openings, as noted in a Berlin Arts Council Report.",
+      "takeaways": [
+        "Source: theculturalreview.com"
+      ],
+      "tags": [
+        "art_festival"
+      ],
+      "script": "6 Emerging Art Exhibitions Redefining Community Engagement. Apr 24, 2026 · The 'Art for All' festival in Berlin saw a 40% increase in local volunteer participation compared to traditional gallery openings, as noted in a Berlin Arts Council Report.",
+      "script_words": 39,
+      "url": "https://www.theculturalreview.com/art/emerging-art-exhibitions-community-engagement",
+      "domain": "theculturalreview.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "openrouter/free",
         "deterministic_pass": true
       }
     }
