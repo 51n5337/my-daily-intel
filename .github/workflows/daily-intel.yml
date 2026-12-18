@@ -1,0 +1,136 @@
+name: Daily Intel Briefing
+
+on:
+  schedule:
+    - cron: "0 17 * * *" # 00:00 Asia/Bangkok (17:00 UTC) — GitHub Actions cron is always UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install lightweight dependencies
+        run: pip install -r requirements.txt
+
+      - name: Seed existing archive for deduplication
+        run: |
+          if [ -f docs/data/briefs.json ]; then
+            mkdir -p out/daily-intel-portal/docs/data
+            cp docs/data/briefs.json out/daily-intel-portal/docs/data/briefs.json
+          fi
+
+      - name: Run Daily Intel pipeline
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          VAR_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          VAR_MODEL: ${{ vars.LLM_MODEL }}
+          VAR_JUDGE_MODEL: ${{ vars.JUDGE_MODEL }}
+          DEPLOY_DRY_RUN: "true"
+        run: |
+          if [ -z "${LLM_API_KEY:-}" ]; then
+            echo "::notice::Tier 1 (Zero-Key mode): LLM_API_KEY is not set — building portal with raw snippets. Add a free OpenRouter or Groq key as LLM_API_KEY to unlock Tier 2 AI summaries."
+            export OLLAMA_URL="http://127.0.0.1:1"
+            export MODEL="none"
+            export JUDGE_MODEL="none"
+          else
+            # Auto-detect provider from key prefix unless overridden by repo Variables
+            case "$LLM_API_KEY" in
+              sk-or-*)
+                PROVIDER="OpenRouter"
+                DEF_URL="https://openrouter.ai/api/v1/chat/completions"
+                DEF_MODEL="openrouter/free"
+                DEF_JUDGE="openrouter/free"
+                ;;
+              gsk_*)
+                PROVIDER="Groq"
+                DEF_URL="https://api.groq.com/openai/v1/chat/completions"
+                DEF_MODEL="llama-3.3-70b-versatile"
+                DEF_JUDGE="llama-3.1-8b-instant"
+                ;;
+              AIza*)
+                PROVIDER="Google Gemini"
+                DEF_URL="https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+                DEF_MODEL="gemini-2.5-flash"
+                DEF_JUDGE="gemini-2.5-flash"
+                ;;
+              sk-*)
+                PROVIDER="OpenAI"
+                DEF_URL="https://api.openai.com/v1/chat/completions"
+                DEF_MODEL="gpt-4o-mini"
+                DEF_JUDGE="gpt-4o-mini"
+                ;;
+              *)
+                PROVIDER="OpenRouter (default)"
+                DEF_URL="https://openrouter.ai/api/v1/chat/completions"
+                DEF_MODEL="openrouter/free"
+                DEF_JUDGE="openrouter/free"
+                ;;
+            esac
+            export OLLAMA_URL="${VAR_BASE_URL:-$DEF_URL}"
+            export MODEL="${VAR_MODEL:-$DEF_MODEL}"
+            export JUDGE_MODEL="${VAR_JUDGE_MODEL:-$DEF_JUDGE}"
+            echo "::notice::Tier 2 AI mode: provider=${PROVIDER} model=${MODEL} judge=${JUDGE_MODEL}"
+          fi
+          ./run.sh
+
+      - name: Publish static portal to docs/
+        run: |
+          mkdir -p docs
+          cp -R out/daily-intel-portal/docs/* docs/
+          touch docs/.nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/
+          git diff --cached --quiet || (git commit -m "[INTEL] Update daily briefing" && git push)
+
+      - name: Write C-ZONE receipt summary
+        if: always()
+        run: |
+          python3 - <<'PYEOF' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+
+          receipts = sorted(Path("_receipts").glob("receipt-*.txt")) if Path("_receipts").exists() else []
+          print("## C-ZONE Daily Intel Run Summary\n")
+          if not receipts:
+              print("_No receipts emitted._")
+          else:
+              print("| Stage | Status | Details |")
+              print("| :--- | :--- | :--- |")
+              for r in receipts:
+                  lines = r.read_text(encoding="utf-8", errors="replace").splitlines()
+                  end_line = next((l for l in reversed(lines) if "] END " in l), "")
+                  stage = r.name.split("-", 3)[-1].removesuffix(".txt")
+                  if end_line and "{" in end_line:
+                      try:
+                          res = json.loads(end_line[end_line.find("{"):]).get("result", {})
+                      except Exception:
+                          res = {}
+                      status = res.get("status", "unknown")
+                      parts = []
+                      for k in ("total_items", "extract_counts", "dropped_thin_snippets", "llm_ok", "fallback_count", "verified_count", "quarantined_count", "new_entries", "total_entries", "docs_tree_sha256"):
+                          if k in res:
+                              parts.append(f"`{k}={res[k]}`")
+                      print(f"| `{stage}` | `{status}` | {' '.join(parts) or '-'} |")
+                  else:
+                      print(f"| `{stage}` | `incomplete` | see `{r.name}` in artifact |")
+              print(f"\n**Receipts archived in artifact `czone-receipts`:** {len(receipts)} files")
+          PYEOF
+
+      - name: Upload C-ZONE receipts artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: czone-receipts
+          path: _receipts/
+          retention-days: 30
+          if-no-files-found: ignore
