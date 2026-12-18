@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-18 07:15 UTC",
+  "updated_at": "2026-12-18 07:21 UTC",
   "last_model": "gemini-2.5-flash",
   "topics": [
     {
@@ -30,8 +30,37 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 21,
+  "total_entries": 27,
   "entries": [
+    {
+      "id": "INT-20261218-F830E9",
+      "date": "2026-12-18",
+      "category": "art_festival",
+      "title": "True Colors Festival - The Nippon Foundation",
+      "tldr": "Going forward, the event will be held as the True Colors Festival, as a celebration of diversity embracing various different disabilities, languages, and nationalities.",
+      "brief": "Going forward, the event will be held as the True Colors Festival, as a celebration of diversity embracing various different disabilities, languages, and nationalities.",
+      "takeaways": [
+        "Source: en.nippon-foundation.or.jp"
+      ],
+      "tags": [
+        "art_festival"
+      ],
+      "script": "True Colors Festival - The Nippon Foundation. Going forward, the event will be held as the True Colors Festival, as a celebration of diversity embracing various different disabilities, languages, and nationalities.",
+      "script_words": 31,
+      "url": "https://en.nippon-foundation.or.jp/what/projects/security/inclusive_society/festival_of_disabled_artists",
+      "domain": "en.nippon-foundation.or.jp",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 1781,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "gemini-2.5-flash",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261218-F17868",
       "date": "2026-12-18",
@@ -58,6 +87,35 @@
         "score": 3,
         "reason": "judge_unavailable:HTTPError",
         "judge_model": "openrouter/free",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-EAE881",
+      "date": "2026-12-18",
+      "category": "art_festival",
+      "title": "Values and challenges of participatory art in ... - Frontiers",
+      "tldr": "Sep 5, 2025 · This study adopts a systematic literature review (SLR) approach to explore participatory art within urban space, community development, and civic culture, particularl",
+      "brief": "Sep 5, 2025 · This study adopts a systematic literature review (SLR) approach to explore participatory art within urban space, community development, and civic culture, particularly its role in shaping the development of cities and communities.",
+      "takeaways": [
+        "Source: frontiersin.org"
+      ],
+      "tags": [
+        "art_festival"
+      ],
+      "script": "Values and challenges of participatory art in ... - Frontiers. Sep 5, 2025 · This study adopts a systematic literature review (SLR) approach to explore participatory art within urban space, community development, and civic culture, particularly its role in shaping the development of cities and communities.",
+      "script_words": 46,
+      "url": "https://www.frontiersin.org/journals/sociology/articles/10.3389/fsoc.2025.1571383/full",
+      "domain": "frontiersin.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "gemini-2.5-flash",
         "deterministic_pass": true
       }
     },
@@ -357,6 +415,35 @@
       }
     },
     {
+      "id": "INT-20261218-A56DBF",
+      "date": "2026-12-18",
+      "category": "art_festival",
+      "title": "Public art - Wikipedia",
+      "tldr": "Public art is art made or placed in open spaces such as streets, plazas, parks, and civic buildings, where anyone can encounter it free of charge rather than inside a museum, galle",
+      "brief": "Public art is art made or placed in open spaces such as streets, plazas, parks, and civic buildings, where anyone can encounter it free of charge rather than inside a museum, gallery, or private collection.",
+      "takeaways": [
+        "Source: en.wikipedia.org"
+      ],
+      "tags": [
+        "art_festival"
+      ],
+      "script": "Public art - Wikipedia. Public art is art made or placed in open spaces such as streets, plazas, parks, and civic buildings, where anyone can encounter it free of charge rather than inside a museum, gallery, or private collection.",
+      "script_words": 39,
+      "url": "https://en.wikipedia.org/wiki/Public_art",
+      "domain": "en.wikipedia.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "gemini-2.5-flash",
+        "deterministic_pass": true
+      }
+    },
+    {
       "id": "INT-20261218-9767BE",
       "date": "2026-12-18",
       "category": "rights_th",
@@ -376,6 +463,35 @@
       "engine": "ddgs",
       "extract_method": "snippet_only",
       "article_chars": 312,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "gemini-2.5-flash",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-7B0300",
+      "date": "2026-12-18",
+      "category": "social_ent",
+      "title": "14 Social Enterprise Examples (2026): Models That Earn",
+      "tldr": "Mar 6, 2024 · Social enterprises are businesses that exist to fix a social or environmental problem—and they keep the lights on with revenue, not only donations. This 2026 list kee",
+      "brief": "Mar 6, 2024 · Social enterprises are businesses that exist to fix a social or environmental problem—and they keep the lights on with revenue, not only donations. This 2026 list keeps 14 operating examples.",
+      "takeaways": [
+        "Source: causeartist.com"
+      ],
+      "tags": [
+        "social_ent"
+      ],
+      "script": "14 Social Enterprise Examples (2026): Models That Earn. Mar 6, 2024 · Social enterprises are businesses that exist to fix a social or environmental problem—and they keep the lights on with revenue, not only donations. This 2026 list keeps 14 operating examples.",
+      "script_words": 42,
+      "url": "https://www.causeartist.com/blog/social-enterprises",
+      "domain": "causeartist.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
       "summary_mode": "fallback",
       "delulu_check": {
         "verdict": "PASS",
@@ -602,6 +718,35 @@
       }
     },
     {
+      "id": "INT-20261218-381A5D",
+      "date": "2026-12-18",
+      "category": "aging_care",
+      "title": "An exploration of live–work housing conditions of low-income ...",
+      "tldr": "The aim is to understand the housing and livelihood situation of older low-income inhabitants of KT, to assess the suitability of their physical environment and areas that could be",
+      "brief": "The aim is to understand the housing and livelihood situation of older low-income inhabitants of KT, to assess the suitability of their physical environment and areas that could be improved to enable it to serve as livework housing and to facilitate aging in place, and to inform future work.",
+      "takeaways": [
+        "Source: tandfonline.com"
+      ],
+      "tags": [
+        "aging_care"
+      ],
+      "script": "An exploration of live–work housing conditions of low-income .... The aim is to understand the housing and livelihood situation of older low-income inhabitants of KT, to assess the suitability of their physical environment and areas that could be improved to enable it to serve as livework housing and to facilitate aging in place, and to inform future work.",
+      "script_words": 58,
+      "url": "https://www.tandfonline.com/doi/pdf/10.1080/08882746.2024.2387416",
+      "domain": "tandfonline.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 292,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "gemini-2.5-flash",
+        "deterministic_pass": true
+      }
+    },
+    {
       "id": "INT-20261218-2104E8",
       "date": "2026-12-18",
       "category": "art_festival",
@@ -650,6 +795,35 @@
       "engine": "ddgs",
       "extract_method": "direct_http",
       "article_chars": 2042,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "gemini-2.5-flash",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-0FE2F4",
+      "date": "2026-12-18",
+      "category": "social_ent",
+      "title": "Social enterprise - Wikipedia",
+      "tldr": "A social enterprise is an organisation that applies commercial strategies to maximise improvements in financial, social and environmental well-being. [1] Profit made through fundra",
+      "brief": "A social enterprise is an organisation that applies commercial strategies to maximise improvements in financial, social and environmental well-being. [1] Profit made through fundraising or the sale of products is reinvested in the organisation's mission, [2] making them more sustainable than a non-profit organisation that may solely rely on grant money, donations or government policies. [3] A ...",
+      "takeaways": [
+        "Source: en.wikipedia.org"
+      ],
+      "tags": [
+        "social_ent"
+      ],
+      "script": "Social enterprise - Wikipedia. A social enterprise is an organisation that applies commercial strategies to maximise improvements in financial, social and environmental well-being. [1] Profit made through fundraising or the sale of products is reinvested in the organisation's mission, [2] making them more sustainable than a non-profit organisation that may solely rely on grant money, donations or government policies. [3] A ...",
+      "script_words": 62,
+      "url": "https://en.wikipedia.org/wiki/Social_enterprise",
+      "domain": "en.wikipedia.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 399,
       "summary_mode": "fallback",
       "delulu_check": {
         "verdict": "PASS",
