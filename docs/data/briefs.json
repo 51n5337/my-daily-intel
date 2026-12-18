@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-18 07:30 UTC",
+  "updated_at": "2026-12-18 20:55 UTC",
   "last_model": "gemini-3.5-flash-lite",
   "topics": [
     {
@@ -30,7 +30,7 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 33,
+  "total_entries": 36,
   "entries": [
     {
       "id": "INT-20261218-F830E9",
@@ -543,6 +543,39 @@
       }
     },
     {
+      "id": "INT-20261218-9836F3",
+      "date": "2026-12-18",
+      "category": "aging_care",
+      "title": "Thailand’s Super-Aged Transition Demands Strategic Policy Reform",
+      "tldr": "Thailand faces becoming a super-aged society without achieving prior prosperity, risking widening care disparities unless strategic reforms are implemented.",
+      "brief": "As Thailand shifts toward a super-aged society, it faces the critical risk of aging before achieving economic prosperity, which could exacerbate care disparities. To counter this, experts emphasize the necessity of coordinated strategic reforms across multiple sectors. Key areas requiring attention include financing, workforce development, digital infrastructure, and ATMP regulatory preparedness. Without these proactive measures, the nation's healthcare and support systems may struggle to meet the demands of an aging population. The situation highlights the urgency for comprehensive national planning to ensure sustainable care and support.",
+      "takeaways": [
+        "Thailand is transitioning into a super-aged society.",
+        "The nation faces the risk of aging before achieving widespread prosperity.",
+        "Strategic reforms are needed in financing, workforce, digital infrastructure, and ATMP regulation."
+      ],
+      "tags": [
+        "aging care",
+        "policy reform",
+        "thailand"
+      ],
+      "script": "PAM online. Today we examine Thailand's critical demographic shift as the nation transitions toward becoming a super-aged society. Analysts warn that without coordinated intervention, the country faces the distinct risk of aging before achieving broader economic prosperity, which threatens to increase care disparities nationwide. To address these vulnerabilities, strategic reforms must target several key pillars, including sustainable financing, workforce development, enhanced digital infrastructure, and advanced therapy medicinal product regulatory preparedness. Without these vital updates, the social and economic foundations required to support an older population may fall short. For more details, consult the full report on journals.sagepub.com.",
+      "script_words": 97,
+      "url": "https://journals.sagepub.com/doi/full/10.1177/00469580261427095",
+      "domain": "journals.sagepub.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 315,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without introducing any contradictions or fabricated facts.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
       "id": "INT-20261218-9767BE",
       "date": "2026-12-18",
       "category": "rights_th",
@@ -568,6 +601,39 @@
         "score": 3,
         "reason": "judge_unavailable:HTTPError",
         "judge_model": "gemini-2.5-flash",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-8EAE3A",
+      "date": "2026-12-18",
+      "category": "rights_th",
+      "title": "Diversity and inclusion amid an evolving regulatory landscape",
+      "tldr": "Philippine workplaces are advancing diversity, equity, and inclusion through laws, global agreements, and corporate talent strategies.",
+      "brief": "Diversity, equity, and inclusion are gaining importance in Philippine workplaces as a core element of enabling workers to belong without hiding parts of themselves. The country has supported this movement by ratifying domestic legislation like the Magna Carta for Women and signing global agreements including the United Nations Sustainable Development Goals. According to a 2025 Jobstreet by SEEK report, 63 percent of Filipino companies have adopted DEI initiatives, representing the highest adoption rate among included Southeast Asian markets. Companies implement various measures such as antidiscrimination policies, unconscious bias training, and inclusive job descriptions tailored to specific industries like business process outsourcing, manufacturing, and retail. Grounding these practices in business priorities and workplace culture helps shift inclusion from mere compliance to a lasting organizational culture.",
+      "takeaways": [
+        "63 percent of Filipino companies adopted DEI initiatives according to a 2025 Jobstreet by SEEK report.",
+        "The Philippines has ratified laws like the Magna Carta for Women and the Magna Carta for Disabled Persons.",
+        "Industries implement tailored DEI measures ranging from psychological safety in BPO sectors to facility accessibility in manufacturing."
+      ],
+      "tags": [
+        "diversity and inclusion",
+        "regulatory landscape",
+        "workplace culture"
+      ],
+      "script": "PAM online. Today we examine how diversity, equity, and inclusion are evolving within the regulatory and corporate landscape of the Philippines. Inclusion at its core enables individuals to show up at work authentically. The country has backed this movement by ratifying key domestic legislation, including the Magna Carta for Women and the Magna Carta for Disabled Persons, alongside signing major global agreements like the United Nations Sustainable Development Goals. A 2025 report by Jobstreet by SEEK highlights that 63 percent of Filipino companies have adopted DEI initiatives, marking the highest rate among regional markets studied. Organizations implement these practices across diverse sectors, tailoring approaches from psychological safety in shared services to safety and accessibility in manufacturing and protective protocols in retail. Grounding these efforts in organizational realities turns inclusion from compliance into culture. For more insights, review the full analysis on deloitte.com.",
+      "script_words": 142,
+      "url": "https://www.deloitte.com/southeast-asia/en/services/audit/perspectives/dei.html",
+      "domain": "deloitte.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects the source text without introducing major hallucinations or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
         "deterministic_pass": true
       }
     },
@@ -600,6 +666,35 @@
         "verdict": "PASS",
         "score": 5,
         "reason": "The generated brief is fully grounded in the source text and accurately summarizes its key points.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-7B83EF",
+      "date": "2026-12-18",
+      "category": "rights_th",
+      "title": "Laws and gender equality in Southeast Asia: SIGI 2024 ... - OECD",
+      "tldr": "What are the structural barriers to women's empowerment and inclusive development in Southeast Asia? Building on data from the fifth edition of the SIGI, the SIGI 2024 Regional Rep",
+      "brief": "What are the structural barriers to women's empowerment and inclusive development in Southeast Asia? Building on data from the fifth edition of the SIGI, the SIGI 2024 Regional Report for Southeast Asia: Time to Care provides new evidence-based analysis on the progress and setbacks in eliminating the root causes of gender inequality in 11 countries of the region. It underscores how multiple ...",
+      "takeaways": [
+        "Source: oecd.org"
+      ],
+      "tags": [
+        "rights_th"
+      ],
+      "script": "Laws and gender equality in Southeast Asia: SIGI 2024 ... - OECD. What are the structural barriers to women's empowerment and inclusive development in Southeast Asia? Building on data from the fifth edition of the SIGI, the SIGI 2024 Regional Report for Southeast Asia: Time to Care provides new evidence-based analysis on the progress and setbacks in eliminating the root causes of gender inequality in 11 countries of the region. It underscores how multiple ...",
+      "script_words": 75,
+      "url": "https://www.oecd.org/en/publications/sigi-2024-regional-report-for-southeast-asia_7fc15e1c-en/full-report/component-7.html",
+      "domain": "oecd.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 397,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects and directly summarizes the source text without any fabrication.",
         "judge_model": "gemini-3.5-flash-lite",
         "deterministic_pass": true
       }
