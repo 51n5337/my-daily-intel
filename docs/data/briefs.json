@@ -2,8 +2,8 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-18 07:21 UTC",
-  "last_model": "gemini-2.5-flash",
+  "updated_at": "2026-12-18 07:30 UTC",
+  "last_model": "gemini-3.5-flash-lite",
   "topics": [
     {
       "id": "rights_th",
@@ -30,7 +30,7 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 27,
+  "total_entries": 33,
   "entries": [
     {
       "id": "INT-20261218-F830E9",
@@ -116,6 +116,39 @@
         "score": 3,
         "reason": "judge_unavailable:HTTPError",
         "judge_model": "gemini-2.5-flash",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-E7E21E",
+      "date": "2026-12-18",
+      "category": "social_ent",
+      "title": "Starting a Nonprofit Coffee Shop: Research and Regulations",
+      "tldr": "Starting a nonprofit coffee shop requires thorough planning, research, and understanding of local nonprofit requirements and regulations.",
+      "brief": "Launching a nonprofit coffee shop begins with careful research and planning. Founders must understand the specific requirements and regulations necessary for establishing a nonprofit organization in their local area. This foundational step ensures compliance before diving further into the business process. Proper preparation helps navigate the complex legal and operational framework of running a community-focused enterprise.",
+      "takeaways": [
+        "Conduct thorough research and planning before starting",
+        "Investigate local nonprofit requirements and regulations",
+        "Establish compliance as a primary foundational step"
+      ],
+      "tags": [
+        "nonprofit",
+        "business planning",
+        "regulations"
+      ],
+      "script": "PAM online. Today we examine the initial steps for launching a nonprofit coffee shop. According to recent guidance, founders must begin with thorough research and planning before diving into the operational process. Crucially, this requires investigating the specific requirements and regulations for establishing a nonprofit organization in your local area. Grounding your venture in regulatory compliance is essential for long-term operational success. For more details, consult chefsresource.com.",
+      "script_words": 67,
+      "url": "https://www.chefsresource.com/how-to-start-a-nonprofit-coffee-shop",
+      "domain": "chefsresource.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 226,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without introducing any fabrications or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
         "deterministic_pass": true
       }
     },
@@ -386,6 +419,39 @@
       }
     },
     {
+      "id": "INT-20261218-C06C92",
+      "date": "2026-12-18",
+      "category": "aging_care",
+      "title": "Improving LGBTQ+ Inclusive Care in Long-Term Care Facilities",
+      "tldr": "A study explored long-term care staff perspectives on LGBTQ+ resident care, identifying key barriers, facilitators, and recommendations for improvement.",
+      "brief": "A study by Andrew Alberth examined staff perspectives on LGBTQ+ residents in nursing homes and assisted living facilities. Researchers conducted semi-structured interviews with 34 direct care staff and administrators to understand barriers, facilitators, and recommendations for LGBTQ+ inclusive care. Findings highlighted challenges such as a lack of training on LGBTQ+-specific needs, difficulty identifying residents, and navigating interactions. Conversely, facilitators included a commitment to high-quality care and the presence of LGBTQ+ staff and residents. Recommendations from staff included implementing specific training, displaying LGBTQ+ symbols, and creating socialization opportunities. The study notes that further research is needed to understand the perspectives of LGBTQ+ residents themselves.",
+      "takeaways": [
+        "Interviews with 34 direct care staff and administrators evaluated LGBTQ+ care perspectives.",
+        "Reported barriers include training deficits and navigating interactions with residents.",
+        "Staff recommended specialized training, inclusive visual symbols, and socialization opportunities."
+      ],
+      "tags": [
+        "aging care",
+        "lgbtq+",
+        "long term care"
+      ],
+      "script": "PAM online. A recent study published in the National Library of Medicine explores staff perspectives on improving LGBTQ+ inclusive care in long-term care facilities. Researcher Andrew Alberth utilized semi-structured interviews with thirty-four direct care staff and administrators from nursing homes and assisted living facilities. The study identified significant barriers to care, including a lack of LGBTQ+-specific training and challenges in identifying and interacting with LGBTQ+ residents. However, facilitators such as staff dedication to high-quality care and the presence of LGBTQ+ individuals in the facilities helped bridge gaps. To improve care, staff recommended implementing targeted training, incorporating LGBTQ+ symbols into facility décor and promotional materials, and expanding socialization opportunities. The study concludes that additional research is necessary to fully understand the direct perspectives of LGBTQ+ residents in long-term care settings. Source domain: pmc.ncbi.nlm.nih.gov.",
+      "script_words": 132,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12761038",
+      "domain": "pmc.ncbi.nlm.nih.gov",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 2856,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any facts or details.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
       "id": "INT-20261218-BBB92A",
       "date": "2026-12-18",
       "category": "aging_care",
@@ -411,6 +477,39 @@
         "score": 3,
         "reason": "judge_unavailable:HTTPError",
         "judge_model": "openrouter/free",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-ACAE44",
+      "date": "2026-12-18",
+      "category": "aging_care",
+      "title": "Finding an LGBTQ+ Inclusive Long-Term Care Community",
+      "tldr": "The HRC Foundation and SAGE provide resources, including a consumer guide and California addendum, to help LGBTQ+ elders vet long-term care facilities.",
+      "brief": "Moving into a long-term care community requires careful consideration of welcoming policies, practices, and culture, especially for LGBTQ+ elders seeking safe and inclusive environments. To assist with this process, the HRC Foundation and SAGE created a consumer guide on how to properly screen local facilities. Additionally, a California Addendum developed in partnership with Archstone Foundation provides assessment tips, an overview of SAGE programs, and local resource directories. These materials reflect efforts over the past three years to increase culturally competent aging services. Individuals can access these tools to ensure long-term care providers meet inclusivity standards.",
+      "takeaways": [
+        "The HRC Foundation and SAGE developed a consumer guide to help vet long-term care facilities for LGBTQ+ inclusivity.",
+        "A California Addendum, created with Archstone Foundation, provides assessment tips and resource directories for older LGBTQ+ adults.",
+        "Welcoming policies, practices, and culture are key factors to consider when selecting an inclusive facility."
+      ],
+      "tags": [
+        "aging care",
+        "lgbtq+",
+        "community"
+      ],
+      "script": "PAM online. Today we examine resources for finding inclusive senior housing. Moving into a long-term care community is a major life transition, and LGBTQ+ elders deserve safe environments with welcoming policies, practices, and culture. To address this need, the Human Rights Campaign Foundation and SAGE released a consumer guide that teaches individuals how to vet local facilities for inclusivity. Furthermore, a specific California Addendum created in partnership with the Archstone Foundation offers tips to assess service providers, outlines SAGE programs supporting older adults in California, and lists local resource directories. These tools reflect ongoing efforts to expand culturally competent aging and long-term care services. Source domain: hrc.org.",
+      "script_words": 107,
+      "url": "https://www.hrc.org/resources/consumer-guide",
+      "domain": "hrc.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 2565,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without any major fabrications or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
         "deterministic_pass": true
       }
     },
@@ -473,6 +572,39 @@
       }
     },
     {
+      "id": "INT-20261218-843545",
+      "date": "2026-12-18",
+      "category": "art_festival",
+      "title": "Asian Youth Cultural Association Hosts AYCA Youth Arts Festival 2026",
+      "tldr": "The youth-led nonprofit hosted its AYCA Youth Arts Festival 2026 as an America 250 Commemorative Edition celebrating culture and community.",
+      "brief": "The Asian Youth Cultural Association, a youth-founded and youth-led nonprofit organization, held its AYCA Youth Arts Festival 2026 at Sandy Run Middle School. The America 250 Commemorative Edition brought together performers, families, and volunteers to celebrate America's 250th anniversary through dance, music, and art. The organization is driven by over 20 youth and junior council leaders and focuses on creative expression, cultural dialogue, community engagement, and youth leadership. Its core programming includes events and festivals, cultural exchanges, and collaborative artistic spaces. Headquartered in Paoli, Pennsylvania, the organization continues to empower young people to explore identity and build leadership skills.",
+      "takeaways": [
+        "AYCA hosted the Youth Arts Festival 2026 as an America 250 Commemorative Edition at Sandy Run Middle School.",
+        "The organization is 100 percent youth-founded and youth-led, featuring more than 20 youth and junior council leaders.",
+        "Core focus areas include events and festivals, cultural exchange, and inclusive spaces for youth collaboration."
+      ],
+      "tags": [
+        "arts festival",
+        "cultural exchange",
+        "youth leadership"
+      ],
+      "script": "PAM online. Today we examine an update from the Asian Youth Cultural Association, which recently hosted its AYCA Youth Arts Festival 2026. Held at Sandy Run Middle School, this gathering served as an America 250 Commemorative Edition, bringing together performers, families, and volunteers to celebrate the anniversary through dance, music, and art. Operating as a completely youth-founded and youth-led nonprofit, the organization relies on more than 20 youth and junior council leaders to steer its mission. Their initiatives center on creative expression, cultural exchange, and community engagement, providing young people with collaborative spaces across visual arts and performance. Based in Paoli, Pennsylvania, the association continues to foster leadership skills and cultural dialogue for the next generation. This summary is sourced from asianyouthculturalassociation.org.",
+      "script_words": 122,
+      "url": "https://asianyouthculturalassociation.org/",
+      "domain": "asianyouthculturalassociation.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 1925,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief is fully grounded in the source text and accurately summarizes its key points.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
       "id": "INT-20261218-7B0300",
       "date": "2026-12-18",
       "category": "social_ent",
@@ -527,6 +659,39 @@
         "score": 3,
         "reason": "judge_unavailable:HTTPError",
         "judge_model": "gemini-2.5-flash",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-64E6DD",
+      "date": "2026-12-18",
+      "category": "art_festival",
+      "title": "Socially Engaged Public Art in East Asia Explored in New Anthology",
+      "tldr": "An anthology examines socially engaged public art across East Asia, highlighting how creative practices function as social movements.",
+      "brief": "A newly published edited volume, Socially Engaged Public Art in East Asia: Space, Place, and Community in Action, presents research essays focusing on regions including mainland China, Hong Kong, Taiwan, South Korea, and Japan. The book explores topics such as female agency, community empowerment, and environmental awareness, arguing for a paradigm shift from art as being to art as doing. It highlights case studies ranging from street art and mural projects in urban centers to grassroots initiatives and rural village festivals. While featuring a foreword by Grant Kester noting it as a comprehensive survey, the text also examines the terminology surrounding socially engaged public art, or SEPA. Ultimately, the collection demonstrates how these practices activate space, place, and community through grassroots discourse.",
+      "takeaways": [
+        "The volume covers art practices across mainland China, Hong Kong, Taiwan, South Korea, and Japan.",
+        "Case studies examine topics like female agency, environmental awareness, and community empowerment.",
+        "The book explores a paradigm shift perceiving art as doing rather than being."
+      ],
+      "tags": [
+        "public art",
+        "east asia",
+        "art festival"
+      ],
+      "script": "PAM online. Today we examine a new research anthology titled Socially Engaged Public Art in East Asia: Space, Place, and Community in Action. This edited volume compiles essays from mainland China, Hong Kong, Taiwan, South Korea, and Japan, focusing on themes like female agency, environmental awareness, and civic participation. The collection argues that these practices represent a paradigm shift from perceiving art as being to art as doing, effectively activating spaces and grassroots discourse. Specific chapters highlight urban street art, community projects like Hi Hill in Hong Kong, village festivals in Shandong Province, and environmental art in Taiwan. The book also discusses terminology like socially engaged public art, or SEPA, distinguishing it from traditional monuments. Source details provided by iias.asia.",
+      "script_words": 120,
+      "url": "https://www.iias.asia/the-review/socially-engaged-public-art",
+      "domain": "iias.asia",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately and faithfully summarizes the source text without any hallucinations or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
         "deterministic_pass": true
       }
     },
@@ -830,6 +995,39 @@
         "score": 3,
         "reason": "judge_unavailable:HTTPError",
         "judge_model": "gemini-2.5-flash",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261218-0D9484",
+      "date": "2026-12-18",
+      "category": "social_ent",
+      "title": "Social Enterprise as an NPHSO Revenue Model",
+      "tldr": "Social enterprises utilize profit-driven business methods to generate revenue for achieving NPHSO mission goals.",
+      "brief": "Social enterprise is defined as a unique business model for NPHSOs that combines a profit-driven approach to fundraising with a core mission. It employs operational and financial methods typical of traditional for-profit businesses. However, unlike standard commercial entities, the profits generated are explicitly directed toward fulfilling the organizational goals of an NPHSO. This model provides alternative options for sustainable fundraising.",
+      "takeaways": [
+        "Social enterprise acts as a unique NPHSO business model",
+        "Employs traditional for-profit methods for fundraising",
+        "Profits are channeled toward achieving NPHSO goals"
+      ],
+      "tags": [
+        "social enterprise",
+        "business model",
+        "fundraising"
+      ],
+      "script": "PAM online. Today we examine the intersection of social enterprise and NPHSO business models. Social enterprise serves as a unique approach aiming to achieve a specific mission through a profit-driven fundraising strategy. While it relies on methods common to traditional for-profit businesses, its primary differentiator is the destination of its financial returns. The profits generated are specifically utilized to achieve the operational goals of an NPHSO, creating a hybrid path for revenue generation. This structure offers organizations alternative options to sustain their operations while staying true to their core mission. Sourced from tandfonline.com.",
+      "script_words": 93,
+      "url": "https://www.tandfonline.com/doi/pdf/10.1080/23303131.2025.2518621",
+      "domain": "tandfonline.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 270,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any false facts or contradicting the original statements.",
+        "judge_model": "gemini-3.5-flash-lite",
         "deterministic_pass": true
       }
     }
