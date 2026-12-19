@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-18 20:55 UTC",
+  "updated_at": "2026-12-19 20:00 UTC",
   "last_model": "gemini-3.5-flash-lite",
   "topics": [
     {
@@ -30,8 +30,235 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 36,
+  "total_entries": 43,
   "entries": [
+    {
+      "id": "INT-20261219-E08163",
+      "date": "2026-12-19",
+      "category": "art_festival",
+      "title": "Thailand Announces Nationwide Pride Month Festivals for 2026",
+      "tldr": "Thailand has scheduled a comprehensive lineup of Pride Month festivals and parades across its various regions for 2026.",
+      "brief": "Thailand is preparing to host Pride Month festivals across the country throughout May and June 2026. Events are scheduled in Bangkok, as well as the Northern, Northeastern, Eastern, and Southern regions. Bangkok events include the Bangkok Pride Parade on May 31, forums, and awards ceremonies. Other regional highlights feature the Chiang Mai Pride Festival, Pattaya International Pride Festival, and Phuket Pride Festival, showcasing diverse cultural celebrations nationwide.",
+      "takeaways": [
+        "Nationwide Pride festivals span Bangkok and Northern, Northeastern, Eastern, and Southern regions.",
+        "Bangkok events feature a pride parade on May 31, plus forums and awards starting late May.",
+        "Regional celebrations include festivals in Chiang Mai, Pattaya, Phuket, and Hat Yai running through June 2026."
+      ],
+      "tags": [
+        "pride month",
+        "thailand",
+        "festivals"
+      ],
+      "script": "PAM online. Thailand is preparing to host a comprehensive series of Pride Month celebrations and festivals across the country throughout May and June 2026. Events will span Bangkok and the Northern, Northeastern, Eastern, and Southern regions. In Bangkok, highlights include the Bangkok Pride Awards on May 28, the Bangkok Pride Parade on May 31 running from Silom Road to Thephasadin Stadium, and multiple forums spanning late May and early June. Regional celebrations feature the Chiang Mai Pride Festival in late May, the Pattaya International Pride Festival in late June, and various events in Phuket, Loei, Khon Kaen, and Hat Yai. This nationwide lineup demonstrates extensive cultural programming across multiple provinces. Source details provided by thailand.go.th.",
+      "script_words": 115,
+      "url": "https://thailand.go.th/public/issue-focus-detail/pride-month-festivals-2026-in-thailand",
+      "domain": "thailand.go.th",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 2023,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any false facts or contradicting the details.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261219-D0CA01",
+      "date": "2026-12-19",
+      "category": "art_festival",
+      "title": "Bangkok Pride 2026 Launches Bid to Host WorldPride 2030",
+      "tldr": "Bangkok announced a five-day Pride festival for 2026, serving as a strategic bid to host WorldPride 2030 and position the city as a global equality leader.",
+      "brief": "Bangkok Pride Festival 2026 is scheduled to take place from May 28 to June 1, featuring a five-day lineup designed to support the city's bid to host WorldPride 2030. Organized by Naruemit Pride and the Bangkok Metropolitan Administration under the theme 'Patch the World with Pride,' the event spans iconic locations like the Silom, Rama I, and Siam districts. Key events include the Bangkok Pride Awards, the Bangkok Pride Forum focusing on intellectual exchange, and a massive grand procession along a 3.8-kilometer route on May 31. The festival aims to showcase Thailand's social progress, economic vitality, and commitment to human rights on the world stage.",
+      "takeaways": [
+        "Bangkok Pride Festival 2026 runs from May 28 to June 1 as a bid for WorldPride 2030.",
+        "The event features the Bangkok Pride Awards, a multi-zone intellectual forum, and a 3.8-kilometer grand procession on May 31.",
+        "Organizers include Naruemit Pride and the Bangkok Metropolitan Administration."
+      ],
+      "tags": [
+        "bangkok pride",
+        "worldpride 2030",
+        "lgbtq+"
+      ],
+      "script": "PAM online. Bangkok is preparing to host a major five-day spectacle to anchor its official bid for WorldPride 2030. Scheduled from May 28 to June 1 under the theme Patch the World with Pride, the festival is organized by Naruemit Pride and the Bangkok Metropolitan Administration. Events will span the Silom, Rama I, and Siam districts, kicking off with the Bangkok Pride Awards and an intellectual forum addressing LGBTQ+ life, technology, and sustainable business. The highlight will arrive on May 31 with a 3.8-kilometer grand procession winding from the Nararom Intersection to Thephasadin Stadium. The initiative serves as a strategic display of Thailand's social progress and economic vitality. Source domain: nationthailand.com.",
+      "script_words": 111,
+      "url": "https://www.nationthailand.com/life/art-culture/40066206",
+      "domain": "nationthailand.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any false facts or contradicting the provided information.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261219-B71F3E",
+      "date": "2026-12-19",
+      "category": "social_ent",
+      "title": "The Social Enterprise Model for Non-Profits: 10 Steps",
+      "tldr": "Non-profits can generate earned revenue through mission-aligned ventures by following a ten-step model ranging from asset auditing to launching online.",
+      "brief": "Non-profit organizations often face financial strain when relying solely on shifting grants and donations, making earned revenue an attractive alternative path. A social enterprise generates earned income by selling products or services that align directly with the organization's mission, such as job-training cafés or consulting services. Developing a social enterprise requires rigorous market discipline, financial planning, and an understanding of specific regulations like unrelated business income tax. The process begins by clarifying motives and auditing existing organizational assets and constraints, such as staff bandwidth, equipment, brand reputation, and board priorities. Leaders must balance a double bottom line that targets both social impact and financial return while consulting legal and accounting professionals prior to launch.",
+      "takeaways": [
+        "Ventures should actively advance the mission rather than solely focus on fundraising.",
+        "Testing demand with small pilots helps mitigate the risks of heavy upfront investment.",
+        "Non-profits must navigate tax rules regarding unrelated business income before launching."
+      ],
+      "tags": [
+        "social enterprise",
+        "nonprofit",
+        "strategy"
+      ],
+      "script": "PAM online. Today we examine the social enterprise model for non-profits as outlined by cuny.com. Non-profit leaders frequently experience the strain of depending entirely on grants and donations that fluctuate with the economy, politics, or donor sentiment. Earned revenue offers a stable alternative, generating income by selling goods or services that directly support the mission, such as a job-training café or a specialized consulting service. Building a sustainable venture requires careful planning, market discipline, and adherence to specific legal and tax frameworks, including unrelated business income rules. The ten-step approach advises organizations to clarify their fundamental motives, audit their internal assets and constraints, and balance a double bottom line that measures both social impact and financial return. Before launching any venture, leaders are encouraged to consult qualified attorneys and accountants to ensure regulatory compliance. For further details, visit cuny.com.",
+      "script_words": 139,
+      "url": "https://www.cuny.com/blog/the-social-enterprise-model-for-non-profits-10-steps-to-mission-driven-revenue",
+      "domain": "cuny.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without introducing any major fabrication or contradiction.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261219-B437F9",
+      "date": "2026-12-19",
+      "category": "art_festival",
+      "title": "Public Art and Civic Participation - Education - Asian Art MuseumSocially Engaged Pub",
+      "tldr": "5.VA:Cn11:Identify how art is used to inform or change beliefs, values, or behaviors of an individual or society. 6.VA:Re7.2: Analyze ways that visual components and cultural assoc",
+      "brief": "5.VA:Cn11:Identify how art is used to inform or change beliefs, values, or behaviors of an individual or society. 6.VA:Re7.2: Analyze ways that visual components and cultural associations suggested by images influence ideas, emotions, and actions. K.MA:Cr1:Discover and share ideas for media artworks using play and/or experimentation. 6.MA:Cn11: Res... See full list on education.asianart.org How can public art preserve the history, struggles, and achievements of individuals and groups and be used as a form of civic participation? See full list on education.asianart.org See full list on educatio",
+      "takeaways": [
+        "Source: education.asianart.org"
+      ],
+      "tags": [
+        "art_festival"
+      ],
+      "script": "Public Art and Civic Participation - Education - Asian Art MuseumSocially Engaged Public Art in East Asia: Space, Place, and ...Festivals, public space and cultural inclusion: public policy ...Asian Youth Cultural Association(AYCA) 亚洲青少年文化协会Bangkok Inclusive Art Festival - Bangkok Art and Culture Centre6 Emerging Art Exhibitions Redefining Community Engagement. 5.VA:Cn11:Identify how art is used to inform or change beliefs, values, or behaviors of an individual or society. 6.VA:Re7.2: Analyze ways that visual components and cultural associations suggested by images influence ideas, emotions, and actions. K.MA:Cr1:Discover and share ideas for media artworks using play and/or experimentation. 6.MA:Cn11: Res... See full list on education.asianart.org How can public art preserve the history, struggles, and achievements of individuals and groups and be used as a form of civic participation? See full list on education.asianart.org See full list on educatio",
+      "script_words": 134,
+      "url": "https://education.asianart.org/resources/public-art-and-civic-participation",
+      "domain": "education.asianart.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects and excerpts content directly from the source text without any fabrication.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261219-A6EB65",
+      "date": "2026-12-19",
+      "category": "aging_care",
+      "title": "Creating LGBTQ+ Inclusive Long-Term Care Facilities",
+      "tldr": "Open dialogues and staff or resident training on LGBTQ+ inclusivity are crucial for building supportive and affirming long-term care communities.",
+      "brief": "Long-term care facilities can lead society by embracing diversity, specifically by supporting marginalized identities like LGBTQ+ seniors. Providing targeted training helps residents and staff understand unique health challenges, promote emotional well-being, and reduce isolation and depression. Training ensures respect for gender identities, sexual orientations, preferred names, and pronouns so seniors can age with dignity. Furthermore, fostering inclusive communities enhances overall quality of life, improves facility reputation, and helps maintain compliance with evolving regulatory requirements.",
+      "takeaways": [
+        "LGBTQ+ seniors often face distinct health and emotional challenges from lifetime stigmatization.",
+        "Inclusivity training promotes emotional well-being and reduces isolation and depression.",
+        "Prioritizing inclusivity aids facilities in regulatory compliance and community reputation."
+      ],
+      "tags": [
+        "aging care",
+        "lgbtq+",
+        "long-term care"
+      ],
+      "script": "PAM online. Today we examine an essential briefing on creating LGBTQ+ inclusive long-term care environments from sagecare.org. For many individuals, residences provide a deep sense of comfort, but that safety can vanish when transitioning into long-term care facilities alongside hundreds of strangers. Respect for personal identities remains integral to that sense of belonging. The source details why LGBTQ+ training is vital for long-term care communities. It helps address unique health challenges stemming from a lifetime of societal discrimination, promotes emotional well-being, and reduces the risk of isolation and depression. Training also builds trust, improves communication, and ensures the use of preferred names and pronouns so seniors can age with dignity. Facilities that prioritize this inclusivity foster stronger social connections, improve community reputation, and stay ahead of evolving regulatory requirements. Ultimately, open dialogues represent a strategic investment in creating communities that respect and celebrate diversity across the entire long-term care sector. This reporting comes directly from sagecare.org.",
+      "script_words": 156,
+      "url": "https://sagecare.org/2024/01/02/creating-lgbtq-inclusive-long-term-care-why-open-conversations-with-residents-matter",
+      "domain": "sagecare.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without any hallucinations or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261219-9CB6BC",
+      "date": "2026-12-19",
+      "category": "social_ent",
+      "title": "FounderToFullTime Evolving Into Changemaker Cafe",
+      "tldr": "FounderToFullTime is rebranding into Changemaker Cafe, an online school and professional development platform for social impact leaders.",
+      "brief": "The FounderToFullTime academy and brand are evolving into Changemaker Cafe, designed as a one-stop online school for social impact learning. The platform's mission is to democratize changemaking and make social impact education accessible for all experience levels. Current live series include Fundraising 101, which covers fundraising history, donor identification, and cases for support, alongside an Animal Rescue series focusing on shelter capacity, advocacy, and rescue strategies. Additionally, the platform offers the Changemaker Accelerator membership and a weekly newsletter called Changemaker Mondays.",
+      "takeaways": [
+        "FounderToFullTime is transitioning into Changemaker Cafe and the Changemaker Accelerator membership.",
+        "Current live content series include Fundraising 101 and Animal Rescue.",
+        "The platform provides a weekly newsletter called Changemaker Mondays."
+      ],
+      "tags": [
+        "social enterprise",
+        "nonprofit",
+        "philanthropy"
+      ],
+      "script": "PAM online. The Founder To Full Time academy and brand are officially evolving into Changemaker Cafe. This new platform aims to serve as a one-stop online school for social impact learning, offering professional development for leaders at all experience levels. Current live content series include Fundraising 101, which covers the history of philanthropy, donor outreach, and compelling case writing, as well as an Animal Rescue series exploring shelter challenges, policy advocacy, and practical rescue strategies. Alongside these weekly video series, the platform features the Changemaker Accelerator membership and a weekly newsletter titled Changemaker Mondays. This evolution builds upon existing content regarding starting nonprofits and social entrepreneurship to better equip leaders with tools for their work. Details are available via changemakercafe.com.",
+      "script_words": 120,
+      "url": "https://changemakercafe.com/",
+      "domain": "changemakercafe.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 2702,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without any hallucinations or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261219-23F5B4",
+      "date": "2026-12-19",
+      "category": "aging_care",
+      "title": "Finding LGBTQ+ Inclusive Long-term Care Communities",
+      "tldr": "Older LGBTQ+ adults often face safety concerns and discrimination in long-term care due to a lack of federal protections, making preparation and vetted resources vital.",
+      "brief": "Moving into a long-term care community is a major life transition, but many older LGBTQ+ individuals feel unsafe expressing their identities while seeking necessary aging support. This apprehension stems partly from a lack of federal protections and ongoing fears of discrimination in care settings. To combat this, organizations like SAGE provide crucial advocacy, direct services, cultural competency training for providers, and virtual community hubs. Additional resources, such as the National Resource Center on LGBTQ+ Aging, offer technical assistance to help elders, families, and caregivers identify genuinely inclusive environments.",
+      "takeaways": [
+        "Older LGBTQ+ adults frequently fear discrimination and lack of safety in long-term care settings.",
+        "The absence of federal protections contributes to safety concerns for aging LGBTQ+ individuals.",
+        "Organizations like SAGE and the National Resource Center on LGBTQ+ Aging offer specialized programs, training, and resources."
+      ],
+      "tags": [
+        "aging care",
+        "lgbtq",
+        "healthcare"
+      ],
+      "script": "PAM online. Navigating long-term care is a major milestone, yet many older LGBTQ+ adults face significant hurdles when seeking supportive aging environments. Because of a lack of federal protections for LGBTQ+ identities, many elders fear discrimination and often feel unsafe being themselves when accessing care. Fortunately, dedicated organizations are working to bridge this gap. SAGE, a national advocacy group operating since 1978, provides direct services through SAGEServes, cultural competency training via SAGECare, and digital connection spaces like SAGEYou. Additionally, the National Resource Center on LGBTQ+ Aging serves as a critical technical assistance hub for elders, families, and caregivers looking to identify inclusive communities. Sourced from lgbtagingcenter.org.",
+      "script_words": 106,
+      "url": "https://lgbtagingcenter.org/resource/finding-an-lgbtq-inclusive-long-term-care-community",
+      "domain": "lgbtagingcenter.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 1808,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without any hallucinations or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261218-F830E9",
       "date": "2026-12-18",
