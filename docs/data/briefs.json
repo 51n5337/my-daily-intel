@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-19 20:00 UTC",
+  "updated_at": "2026-12-20 20:24 UTC",
   "last_model": "gemini-3.5-flash-lite",
   "topics": [
     {
@@ -30,8 +30,170 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 43,
+  "total_entries": 48,
   "entries": [
+    {
+      "id": "INT-20261220-2FE97A",
+      "date": "2026-12-20",
+      "category": "social_ent",
+      "title": "Using the Business Model Canvas for Nonprofit Social Enterprises",
+      "tldr": "Nonprofits can use the Business Model Canvas to clarify value for clients and donors, test new initiatives, and iterate their strategy.",
+      "brief": "The Business Model Canvas offers a concise, one-page framework that helps social enterprises and nonprofits map out major business plan components. Unlike traditional business plans focused on detailed execution, the canvas supports early-stage discovery, high-risk initiatives, and substantial uncertainty. For nonprofits, the framework must account for a dual audience: the clients receiving services and the donors funding them. The guide recommends focusing an initial canvas on a single new initiative rather than the entire organization, prioritizing product-market fit, and continuously revising the model based on ongoing learning.",
+      "takeaways": [
+        "Focus your primary canvas on a new initiative rather than the entire nonprofit.",
+        "Distinguish clients from donors and map separate value propositions for each.",
+        "Prioritize product-market fit and discovery over detailed operational planning early on."
+      ],
+      "tags": [
+        "social enterprise",
+        "nonprofit",
+        "business model"
+      ],
+      "script": "PAM online. Today we examine how nonprofits and social enterprises can leverage the Business Model Canvas to clarify their strategies. While the canvas is only one page, filling it out well requires expressing major business components concisely and understanding how they connect. Nonprofits face an extra layer of complexity because the people receiving services are often different from the people funding them, meaning the model must articulate value for both audiences. Rather than trying to map out an entire established organization all at once, experts recommend focusing your primary canvas on a single new initiative. The canvas serves as a discovery tool for high-risk ideas and uncertainty, allowing teams to test product-market fit and adapt their model as they learn, whereas traditional business plans are better suited for detailed execution of a fully understood model. For further details, consult the complete guide on cityvision.edu.",
+      "script_words": 144,
+      "url": "https://www.cityvision.edu/social-entrepreneurship-using-the-business-model-canvas-for-nonprofits",
+      "domain": "cityvision.edu",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without any hallucinations or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261220-250F6B",
+      "date": "2026-12-20",
+      "category": "rights_th",
+      "title": "ILO Report on Gender Identity and Sexual Orientation in Thailand",
+      "tldr": "The ILO PRIDE project examines workplace discrimination against LGBT workers in Thailand, aiming to promote diversity and equality in employment.",
+      "brief": "People of diverse sexual orientations and gender identities face significant discrimination and violence across all aspects of their lives. Specifically, lesbian, gay, bisexual, and transgender workers encounter employment discrimination that restricts their access to skills, jobs, career advancement opportunities, and social security. In response, the ILO launched the Promoting Rights, Diversity and Equality in the World of Work project, known as PRIDE. This report on Thailand forms part of a broader series of country studies investigating workplace discrimination against LGBT individuals. Ultimately, the initiative identifies effective approaches and good practices to foster workplace equality for all workers.",
+      "takeaways": [
+        "LGBT workers in Thailand face employment discrimination limiting skills, jobs, and social security.",
+        "The ILO PRIDE project examines workplace discrimination and promotes equality.",
+        "The initiative is part of a series of country studies identifying good practices for workplace inclusion."
+      ],
+      "tags": [
+        "lgbt",
+        "employment",
+        "thailand",
+        "ilo"
+      ],
+      "script": "PAM online. A recent International Labour Organization report highlights the challenges faced by lesbian, gay, bisexual, and transgender workers in Thailand. These individuals encounter significant employment discrimination that limits their access to jobs, essential skills, advancement opportunities, and social security. To address these issues, the Promoting Rights, Diversity and Equality in the World of Work project, or PRIDE, examines workplace discrimination and identifies effective approaches to foster equality. This country study is part of a broader series committed to achieving decent work for all women, men, transgender, and intersex people. Source domain: ilo.org.",
+      "script_words": 93,
+      "url": "https://www.ilo.org/publications/gender-identity-and-sexual-orientation-thailand-promoting-rights-diversity",
+      "domain": "ilo.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 876,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without any hallucinations or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261220-1EC77B",
+      "date": "2026-12-20",
+      "category": "social_ent",
+      "title": "NYLPI Nonprofit Toolkit: Starting a Social Enterprise",
+      "tldr": "A toolkit from NYLPI addresses the legal frustrations faced by social entrepreneurs trying to balance profits with social or environmental goals.",
+      "brief": "The NYLPI nonprofit toolkit examines the legal frustrations of social entrepreneurs who attempt to simultaneously pursue financial profits and social or environmental objectives. Traditional businesses often focus on maximizing profit at the expense of those broader social and environmental goals. In response, social enterprises look to provide financial returns while unambiguously pursuing beneficial community or environmental outcomes. This resource assists entrepreneurs navigating these structural and legal complexities.",
+      "takeaways": [
+        "Addresses legal frustrations of social entrepreneurs",
+        "Focuses on balancing profits with social or environmental goals",
+        "Highlights businesses that provide financial returns alongside public benefits"
+      ],
+      "tags": [
+        "social enterprise",
+        "legal toolkit",
+        "nonprofit"
+      ],
+      "script": "PAM online. Today we examine resource materials for mission-driven founders navigating complex structural choices. The New York Lawyers for the Public Interest has released a nonprofit toolkit focused on social enterprises. The material addresses the legal frustrations of entrepreneurs attempting to simultaneously pursue financial profits alongside social or environmental goals. Traditional models often maximize profit at the expense of these broader missions, whereas social enterprises aim to provide financial returns while unambiguously delivering positive community or environmental benefits. This toolkit serves as a guide through those structural challenges. Source domain: nylpi.org.",
+      "script_words": 91,
+      "url": "https://nylpi.org/wp-content/uploads/2020/07/Social-Enterprise.pdf",
+      "domain": "nylpi.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 339,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing major claims or contradicting it.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261220-16EEB4",
+      "date": "2026-12-20",
+      "category": "rights_th",
+      "title": "LGBT Rights in Thailand: Laws and Safety (2026)",
+      "tldr": "Dec 11, 2026 · Same-sex marriage has been legal in Thailand since 2025, but trans people still can't change legal gender. Laws, safety and tips for LGBTQ+ travelers.",
+      "brief": "Dec 11, 2026 · Same-sex marriage has been legal in Thailand since 2025, but trans people still can't change legal gender. Laws, safety and tips for LGBTQ+ travelers.",
+      "takeaways": [
+        "Source: queerintheworld.com"
+      ],
+      "tags": [
+        "rights_th"
+      ],
+      "script": "LGBT Rights in Thailand: Laws and Safety (2026). Dec 11, 2026 · Same-sex marriage has been legal in Thailand since 2025, but trans people still can't change legal gender. Laws, safety and tips for LGBTQ+ travelers.",
+      "script_words": 36,
+      "url": "https://queerintheworld.com/lgbt-rights-in-thailand",
+      "domain": "queerintheworld.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any false facts or contradicting the provided information.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261220-02760F",
+      "date": "2026-12-20",
+      "category": "aging_care",
+      "title": "Equity and Inclusion for LGBTQ+ Residents in VA Care",
+      "tldr": "Qualitative interviews support updating veteran handbooks, person-centered care discussions, and staff training for LGBTQ+ inclusion.",
+      "brief": "Recent qualitative interviews involving veterans and Community Living Center residents support the inclusion of gender identity and sexual orientation within resident handbooks. The findings emphasize discussions regarding person-centered care alongside opportunities for additional staff training and community engagement, such as observing Pride Month in June. Furthermore, resources were developed to support VA long-term care facilities participating in the LEI. These initiatives aim to foster a more inclusive environment for LGBTQ+ residents.",
+      "takeaways": [
+        "Interviews support including gender identity and sexual orientation in handbooks",
+        "Focus placed on person-centered care and additional staff training",
+        "Resources developed to support VA facility participation in the LEI"
+      ],
+      "tags": [
+        "aging care",
+        "lgbtq+",
+        "va facilities"
+      ],
+      "script": "PAM online. A recent qualitative study featuring veterans and Community Living Center residents highlights key lessons for improving equity and inclusion for LGBTQ+ individuals in long-term care. The findings support updating resident handbooks to explicitly include gender identity and sexual orientation. They also emphasize person-centered care discussions, increased staff training opportunities, and community engagement initiatives like observing Pride Month in June. Additionally, new resources were developed to help VA long-term care facilities participate in the Leader Equity Index. Source domain: sciencedirect.com.",
+      "script_words": 81,
+      "url": "https://www.sciencedirect.com/science/article/pii/S1525861024006376",
+      "domain": "sciencedirect.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 395,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without any contradictions or major fabrications.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261219-E08163",
       "date": "2026-12-19",
