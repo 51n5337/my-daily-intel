@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-20 20:24 UTC",
+  "updated_at": "2026-12-21 23:24 UTC",
   "last_model": "gemini-3.5-flash-lite",
   "topics": [
     {
@@ -30,8 +30,128 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 48,
+  "total_entries": 52,
   "entries": [
+    {
+      "id": "INT-20261221-ADFD06",
+      "date": "2026-12-21",
+      "category": "rights_th",
+      "title": "Thailand Marriage Equality Law Takes Effect",
+      "tldr": "Thailand's marriage-equality law became active on January 23, 2025, bringing legal recognition for couples regardless of gender.",
+      "brief": "Thailand's marriage-equality law took effect on January 23, 2025, providing legal recognition of marriage without restricting the genders of the couple across property, inheritance, taxation, medical decision-making, and adoption. However, practical procedures still depend on specific laws, administrative systems, and nationality, meaning binational couples must seek cross-border advice. Additionally, marriage equality does not automatically include legal gender recognition or change gender markers, leaving the OHCHR to continue calling for a Gender Recognition Bill. Protection from discrimination involves multiple legal frameworks, including the Gender Equality Act B.E. 2558 from 2015, which addresses unfair gender discrimination. Employers and schools are also expected to prevent harassment, protect personal data, and maintain clear complaint processes.",
+      "takeaways": [
+        "Marriage equality law took effect on January 23, 2025.",
+        "The law covers property, inheritance, taxation, medical decisions, and adoption.",
+        "Marriage equality does not automatically change legal gender markers or titles."
+      ],
+      "tags": [
+        "lgbtq rights",
+        "marriage equality",
+        "thailand"
+      ],
+      "script": "PAM online. Today we examine the current overview of LGBTQ+ rights in Thailand following the enactment of the marriage-equality law on January 23, 2025. This legislation provides legal recognition of marriage without restricting a couple's gender, impacting areas such as property, inheritance, taxation, medical decisions, and adoption. However, practical procedures depend on specific laws, and binational couples must seek cross-border advice since Thai marriages are not automatically recognized identically everywhere. Furthermore, the source notes that marriage equality does not automatically change legal gender markers or titles, with the OHCHR continuing to push for a Gender Recognition Bill. Protection from discrimination relies on multiple statutes, including the Gender Equality Act B.E. 2558, requiring individuals to navigate specific complaint routes for issues like workplace harassment or job refusal. Source domain: lovefoundation.or.th.",
+      "script_words": 129,
+      "url": "https://lovefoundation.or.th/en/knowledge-base/lgbtq/rights-in-thailand",
+      "domain": "lovefoundation.or.th",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without introducing major factual contradictions or fabrications.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261221-A6EDE6",
+      "date": "2026-12-21",
+      "category": "social_ent",
+      "title": "RECOMMENDATION REPORT - Kenan Foundation Asia",
+      "tldr": "The recommendations set out a comprehensive strategy for enhancing the sustainability and effectiveness of Civil Society Organisations in Thailand, put together through desk resear",
+      "brief": "The recommendations set out a comprehensive strategy for enhancing the sustainability and effectiveness of Civil Society Organisations in Thailand, put together through desk research and consultation workshops with CSO representatives from different regions of Thailand. The consultation workshops focused on capacity building, financial sustainability, and strengthening networks, all crucial ...",
+      "takeaways": [
+        "Source: kenan-asia.org"
+      ],
+      "tags": [
+        "social_ent"
+      ],
+      "script": "RECOMMENDATION REPORT - Kenan Foundation Asia. The recommendations set out a comprehensive strategy for enhancing the sustainability and effectiveness of Civil Society Organisations in Thailand, put together through desk research and consultation workshops with CSO representatives from different regions of Thailand. The consultation workshops focused on capacity building, financial sustainability, and strengthening networks, all crucial ...",
+      "script_words": 56,
+      "url": "https://www.kenan-asia.org/wp-content/uploads/2024/07/Recommendation-Report-for-the-long-term-development-and-sustainability-of-Civil-Society-Organisations-in-Thailand.pdf",
+      "domain": "kenan-asia.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any false information.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261221-3A4A40",
+      "date": "2026-12-21",
+      "category": "social_ent",
+      "title": "BETTER SOCIETY - ธนาคารไทยพาณิชย์",
+      "tldr": "Social Development Overview BETTER SOCIETY SCB drives social development through public-benefit programs and activities across 3 core missions — to elevate quality of life, address",
+      "brief": "Social Development Overview BETTER SOCIETY SCB drives social development through public-benefit programs and activities across 3 core missions — to elevate quality of life, address societal challenges, and build long-term sustainability for Thai society.",
+      "takeaways": [
+        "Source: scb.co.th"
+      ],
+      "tags": [
+        "social_ent"
+      ],
+      "script": "BETTER SOCIETY - ธนาคารไทยพาณิชย์. Social Development Overview BETTER SOCIETY SCB drives social development through public-benefit programs and activities across 3 core missions — to elevate quality of life, address societal challenges, and build long-term sustainability for Thai society.",
+      "script_words": 38,
+      "url": "https://www.scb.co.th/en/about-us/sustainability/better-society",
+      "domain": "scb.co.th",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 254,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects the source text without any contradictions or fabrications.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261221-0E5FA9",
+      "date": "2026-12-21",
+      "category": "aging_care",
+      "title": "Suitable Housing for Elderly Thais, Promoting Physical and ...",
+      "tldr": "Thailand has undergone a rapid transformation into an aging society since 2005, and the healthcare, encompassing both the physical and mental well-being of the elderly, remains a p",
+      "brief": "Thailand has undergone a rapid transformation into an aging society since 2005, and the healthcare, encompassing both the physical and mental well-being of the elderly, remains a paramount concern. Projections indicate that by 2047, there will be approximately 1.2 million dependent elderly individuals, with an estimated cost of 340,000 million Baht for their care. In...",
+      "takeaways": [
+        "Source: sustainability.chula.ac.th"
+      ],
+      "tags": [
+        "aging_care"
+      ],
+      "script": "Suitable Housing for Elderly Thais, Promoting Physical and .... Thailand has undergone a rapid transformation into an aging society since 2005, and the healthcare, encompassing both the physical and mental well-being of the elderly, remains a paramount concern. Projections indicate that by 2047, there will be approximately 1.2 million dependent elderly individuals, with an estimated cost of 340,000 million Baht for their care. In...",
+      "script_words": 64,
+      "url": "https://sustainability.chula.ac.th/report/3244",
+      "domain": "sustainability.chula.ac.th",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any false facts or contradicting the original data.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261220-2FE97A",
       "date": "2026-12-20",
