@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-21 23:24 UTC",
+  "updated_at": "2026-12-22 21:48 UTC",
   "last_model": "gemini-3.5-flash-lite",
   "topics": [
     {
@@ -30,8 +30,198 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 52,
+  "total_entries": 58,
   "entries": [
+    {
+      "id": "INT-20261222-FA4635",
+      "date": "2026-12-22",
+      "category": "rights_th",
+      "title": "Thailand Overview: Geography and Capital",
+      "tldr": "Thailand is located in the center of mainland Southeast Asia within the tropics, with Bangkok as its preeminent urban center.",
+      "brief": "Thailand is a country situated in the center of mainland Southeast Asia. It lies wholly within the tropics and features diverse ecosystems. The capital of the country is Bangkok. The Bangkok metropolitan area serves as the preeminent urban center in Thailand.",
+      "takeaways": [
+        "Located in the center of mainland Southeast Asia",
+        "Wholly within the tropics with diverse ecosystems",
+        "Bangkok metropolitan area is the preeminent urban center"
+      ],
+      "tags": [
+        "thailand",
+        "geography",
+        "bangkok"
+      ],
+      "script": "PAM online. Today we examine a geographic overview of Thailand, a country situated squarely in the center of mainland Southeast Asia. The nation lies entirely within the tropics, encompassing a variety of diverse ecosystems. Its capital, Bangkok, serves as the preeminent urban center within the country, anchoring the metropolitan area's dominance. This summary is brought to you by britannica.com.",
+      "script_words": 59,
+      "url": "https://www.britannica.com/place/Thailand",
+      "domain": "britannica.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 314,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects the information provided in the source text without any fabrication or contradiction.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261222-F851DA",
+      "date": "2026-12-22",
+      "category": "aging_care",
+      "title": "LGBTQ people - Wikipedia",
+      "tldr": "LGBTQ people are individuals who are lesbian, gay, bisexual, transgender, or queer. Other individuals are often included in the group, such as questioning, intersex, asexual, panse",
+      "brief": "LGBTQ people are individuals who are lesbian, gay, bisexual, transgender, or queer. Other individuals are often included in the group, such as questioning, intersex, asexual, pansexual, aromantic, and agender, [1][2] denoted under variants of the initialism \"LGBTQ\".",
+      "takeaways": [
+        "Source: en.wikipedia.org"
+      ],
+      "tags": [
+        "aging_care"
+      ],
+      "script": "LGBTQ people - Wikipedia. LGBTQ people are individuals who are lesbian, gay, bisexual, transgender, or queer. Other individuals are often included in the group, such as questioning, intersex, asexual, pansexual, aromantic, and agender, [1][2] denoted under variants of the initialism \"LGBTQ\".",
+      "script_words": 41,
+      "url": "https://en.wikipedia.org/wiki/LGBTQ_people",
+      "domain": "en.wikipedia.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 266,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects the source text without adding fabricated information.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261222-B033FB",
+      "date": "2026-12-22",
+      "category": "rights_th",
+      "title": "Thailand - Wikipedia",
+      "tldr": "Thailand is recognised as a developing country and holds significant geopolitical importance as a regional power in Southeast Asia.",
+      "brief": "Thailand is recognised as a developing country and holds significant geopolitical importance as a regional power in Southeast Asia.",
+      "takeaways": [
+        "Source: en.wikipedia.org"
+      ],
+      "tags": [
+        "rights_th"
+      ],
+      "script": "Thailand - Wikipedia. Thailand is recognised as a developing country and holds significant geopolitical importance as a regional power in Southeast Asia.",
+      "script_words": 22,
+      "url": "https://en.wikipedia.org/wiki/Thailand",
+      "domain": "en.wikipedia.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects the opening statement of the source text without inventing any new facts.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261222-859E45",
+      "date": "2026-12-22",
+      "category": "art_festival",
+      "title": "Merriam-Webster Definition of Pride",
+      "tldr": "An overview of the definition of pride, highlighting its linguistic usage and biological context regarding lions.",
+      "brief": "The source material explores the definition and contextual uses of the word pride. It highlights the biological definition of a pride as the basic social unit of lions, consisting of two to eighteen adult females, their offspring, and one to seven resident adult males, citing researchers Anne Pusey and Craig Packer. Additionally, it references a literary usage from William Shakespeare involving the phrase pride, pomp, and circumstance of glorious war. This overview connects zoological groupings with classic literary context.",
+      "takeaways": [
+        "A lion pride is a permanent social group of lions.",
+        "Lion prides include two to eighteen adult females and their offspring.",
+        "Lion prides include one to seven resident adult males."
+      ],
+      "tags": [
+        "definition",
+        "wildlife",
+        "literature"
+      ],
+      "script": "PAM online. Today we examine definitions and contextual usages for the word pride. According to the source data, a pride serves as the basic social unit for lions, functioning as a permanent group that typically contains between two and eighteen adult females alongside their offspring, accompanied by one to seven resident adult males, as noted by researchers Anne Pusey and Craig Packer. The text also touches on its literary application through a citation from William Shakespeare mentioning the pride, pomp, and circumstance of glorious war. These references bridge natural history with classical literature. Sourced from merriam-webster.com.",
+      "script_words": 96,
+      "url": "https://www.merriam-webster.com/dictionary/pride",
+      "domain": "merriam-webster.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 282,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any false information.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261222-61388F",
+      "date": "2026-12-22",
+      "category": "rights_th",
+      "title": "Thailand: Economic Status and Human Development Insights",
+      "tldr": "Thailand is recognized as a middle-income emerging market with high human development, having significantly reduced poverty over recent decades.",
+      "brief": "According to the United Nations Development Programme, Thailand is classified as a middle-income emerging country with a high level of human development. Over recent decades, the nation has achieved significant reductions in poverty. These factors highlight the country's ongoing economic and social advancement. The data underscores long-term improvements in the standard of living and developmental status within the region.",
+      "takeaways": [
+        "Classified as a middle-income emerging market",
+        "Recognized by UNDP for high human development",
+        "Achieved notable poverty reduction over recent decades"
+      ],
+      "tags": [
+        "thailand",
+        "economy",
+        "development"
+      ],
+      "script": "PAM online. Today we examine the developmental profile of Thailand, noted by the United Nations Development Programme as a middle-income emerging country demonstrating high human development. Source data indicates that the nation has successfully achieved significant poverty reduction over recent decades, reflecting measurable progress in its socio-economic standing. These indicators highlight long-term developmental improvements captured in records from de.wikipedia.org.",
+      "script_words": 59,
+      "url": "https://de.wikipedia.org/wiki/Thailand",
+      "domain": "de.wikipedia.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 241,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261222-13F1A0",
+      "date": "2026-12-22",
+      "category": "social_ent",
+      "title": "Understanding the Definition and Distribution of Nonprofits",
+      "tldr": "A nonprofit organization is defined by its rule against paying out net earnings to private shareholders or individuals.",
+      "brief": "The defining characteristic of a nonprofit organization is that no part of its net earnings can benefit any private shareholder or individual. Data from the IRS, Business Master Files, and Form 990 returns show that the number of operating nonprofits varies significantly across different states. Research by DataLake llc Nonprofit Research highlights these state-by-state variations based on historical IRS filings. Understanding this baseline is crucial for analyzing the nonprofit sector's geographic footprint and economic scale.",
+      "takeaways": [
+        "Nonprofits are defined by the restriction that net earnings cannot benefit private individuals.",
+        "IRS data reveals a wide range in the number of nonprofits operating across different states.",
+        "Research draws on IRS Business Master Files, Revenue Transaction Files, and e-File Form 990 returns."
+      ],
+      "tags": [
+        "nonprofit",
+        "irs data",
+        "social enterprise"
+      ],
+      "script": "PAM online. A defining characteristic of any nonprofit organization is that no part of its net earnings can ever benefit a private shareholder or individual. According to data from the Internal Revenue Service and analysis by DataLake llc Nonprofit Research utilizing IRS Business Master Files and electronic Form 990 returns, the actual number of operating nonprofits varies widely from state to state. Recognizing these foundational operational rules and geographic distributions provides vital insight into the sector's structure. Source details provided by councilofnonprofits.org.",
+      "script_words": 82,
+      "url": "https://www.councilofnonprofits.org/what-nonprofit",
+      "domain": "councilofnonprofits.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 471,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without introducing major fabrications or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261221-ADFD06",
       "date": "2026-12-21",
