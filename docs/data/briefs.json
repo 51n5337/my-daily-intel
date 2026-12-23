@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-22 21:48 UTC",
+  "updated_at": "2026-12-23 21:46 UTC",
   "last_model": "gemini-3.5-flash-lite",
   "topics": [
     {
@@ -30,8 +30,137 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 58,
+  "total_entries": 62,
   "entries": [
+    {
+      "id": "INT-20261223-F4CD94",
+      "date": "2026-12-23",
+      "category": "aging_care",
+      "title": "Finding an LGBTQ+ Inclusive Long-Term Care Community",
+      "tldr": "An inclusive rooming policy ensures LGBTQ+ individuals receive safe, respectful, and equal treatment in long-term care communities.",
+      "brief": "Long-term care communities require inclusive rooming policies to properly address the needs of LGBTQ+ individuals. These policies establish environments where residents feel safe, respected, and valued in their homes. By implementing such standards, facilities ensure that all people receive equal treatment regardless of their sexual orientation or gender identity. The source text highlights the specific framework needed to protect and honor LGBTQ+ seniors within care settings. This focus underscores the broader necessity of inclusive operational guidelines across residential elder care facilities.",
+      "takeaways": [
+        "Inclusive rooming policies support LGBTQ+ safety in care communities",
+        "Policies mandate equal treatment regardless of sexual orientation",
+        "Gender identity is explicitly protected under inclusive standards"
+      ],
+      "tags": [
+        "aging care",
+        "lgbtq rights",
+        "long term care"
+      ],
+      "script": "PAM online. Today we examine guidelines for finding an LGBTQ plus inclusive long term care community. An inclusive rooming policy recognizes the essential need for LGBTQ plus individuals to feel safe, secure, and respected in their living spaces. Such policies are designed to guarantee equal treatment for residents regardless of sexual orientation or gender identity. Establishing these standards is a critical step in addressing historical disparities and vulnerabilities in elder care. Facilities adopting these measures foster environments where seniors can age with dignity. For more details on these standards, review the full resources available through sageusa dot org.",
+      "script_words": 98,
+      "url": "https://www.sageusa.org/wp-content/uploads/2025/08/lei-consumer-guide-finding-lgbtq-inclusive-ltcc.pdf",
+      "domain": "sageusa.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261223-E9D7E6",
+      "date": "2026-12-23",
+      "category": "rights_th",
+      "title": "Southeast Asia's First: How Thailand's Equality Act Is ...",
+      "tldr": "Jul 11, 2026 · Thailand's Marriage Equality Act, the first in Southeast Asia, legally requires companies to extend spousal benefits like health insurance and pensions to same-sex c",
+      "brief": "Jul 11, 2026 · Thailand's Marriage Equality Act, the first in Southeast Asia, legally requires companies to extend spousal benefits like health insurance and pensions to same-sex couples, moving commitment beyond symbolic gestures. The law tests corporate sincerity by mandating policy changes, such as using gender-neutral language in official documents, but studies show implementation has been uneven, with ...",
+      "takeaways": [
+        "Source: nationthailand.com"
+      ],
+      "tags": [
+        "rights_th"
+      ],
+      "script": "Southeast Asia's First: How Thailand's Equality Act Is .... Jul 11, 2026 · Thailand's Marriage Equality Act, the first in Southeast Asia, legally requires companies to extend spousal benefits like health insurance and pensions to same-sex couples, moving commitment beyond symbolic gestures. The law tests corporate sincerity by mandating policy changes, such as using gender-neutral language in official documents, but studies show implementation has been uneven, with ...",
+      "script_words": 68,
+      "url": "https://www.nationthailand.com/business/corporate/40068516",
+      "domain": "nationthailand.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without introducing major fabrications or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261223-55A634",
+      "date": "2026-12-23",
+      "category": "aging_care",
+      "title": "LGBTQ+ Inclusive Senior Living Readiness Checklist",
+      "tldr": "SAGECare provides a training and credentialing program to help long-term care and healthcare providers create culturally responsive environments for LGBTQ+ older adults.",
+      "brief": "SAGECare operates as SAGE's training and credentialing initiative aimed at aging services, healthcare providers, and long-term care organizations. The program focuses on establishing welcoming and culturally responsive environments for LGBTQ+ older adults. Document metadata indicates an LGBTQ+ Inclusive Senior Living Readiness Checklist authored by Maddie Thompson and produced via Canva. Additional technical details from the source document outline a structured PDF layout containing multiple pages and resources.",
+      "takeaways": [
+        "SAGECare is SAGE's specialized training and credentialing program.",
+        "The initiative focuses on long-term care and healthcare providers.",
+        "The goal is creating culturally responsive environments for LGBTQ+ seniors."
+      ],
+      "tags": [
+        "aging care",
+        "lgbtq+ seniors",
+        "healthcare"
+      ],
+      "script": "PAM online. Today we examine an initiative focused on improving environments for aging populations. SAGECare operates as SAGE's training and credentialing program, specifically designed to help healthcare providers, aging services, and long-term care organizations cultivate welcoming spaces for LGBTQ+ older adults. Source documentation details an LGBTQ+ Inclusive Senior Living Readiness Checklist created by Maddie Thompson using Canva. This resource highlights ongoing efforts within the sector to enhance cultural responsiveness and organizational readiness. Details and frameworks are available via sagecare.org.",
+      "script_words": 79,
+      "url": "https://sagecare.org/wp-content/uploads/sites/4/2026/04/LGBTQ-Inclusive-Senior-Living-Readiness-Checklist.pdf",
+      "domain": "sagecare.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects the text without any fabrication or contradiction.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261223-0977FC",
+      "date": "2026-12-23",
+      "category": "rights_th",
+      "title": "Ship to Shore Rights South-East Asia Focuses on Gender Equality",
+      "tldr": "The Ship to Shore Rights South-East Asia programme commits to mainstreaming gender equality, diversity, and inclusion as vital cross-cutting principles.",
+      "brief": "The Ship to Shore Rights South-East Asia programme has established commitments centered on gender equality, diversity, and inclusion. These values are being mainstreamed as cross-cutting principles across all initiatives. In addition, the programme is pursuing targeted measures to empower groups that face systemic disadvantage. This approach ensures that marginalized populations receive focused support within the operational framework.",
+      "takeaways": [
+        "Mainstreams gender equality, diversity, and inclusion as cross-cutting principles",
+        "Pursues targeted measures for systematically disadvantaged groups",
+        "Operates under the Ship to Shore Rights South-East Asia programme"
+      ],
+      "tags": [
+        "gender equality",
+        "diversity",
+        "southeast asia",
+        "rights"
+      ],
+      "script": "PAM online. The Ship to Shore Rights South-East Asia programme is prioritizing gender equality, diversity, and inclusion as essential cross-cutting principles. According to the initiative, these commitments are actively pursued through targeted measures designed to empower groups facing systemic disadvantage. This operational focus seeks to ensure broader inclusivity across the region's relevant sectors. Source domain: ilo.org.",
+      "script_words": 56,
+      "url": "https://www.ilo.org/sites/default/files/2026-09/ILO+S2SR+Gender+equality+diversity+and+inclusion+strategy+ONLINE.pdf",
+      "domain": "ilo.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 280,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects the source text without inventing any false claims.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261222-FA4635",
       "date": "2026-12-22",
