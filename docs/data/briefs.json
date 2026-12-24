@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-23 21:46 UTC",
+  "updated_at": "2026-12-24 21:47 UTC",
   "last_model": "gemini-3.5-flash-lite",
   "topics": [
     {
@@ -30,8 +30,239 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 62,
+  "total_entries": 69,
   "entries": [
+    {
+      "id": "INT-20261224-E35E06",
+      "date": "2026-12-24",
+      "category": "art_festival",
+      "title": "Thailand Announces Nationwide Pride Month Festivals for 2026",
+      "tldr": "Thailand has announced a nationwide lineup of Pride Month festivals, forums, and parades taking place across every region throughout June 2026.",
+      "brief": "Thailand is preparing for nationwide Pride Month celebrations spanning June 2026, featuring colorful festivals, parades, and conversations centered on unity and acceptance. Key events include Bangkok Pride 2026 running through June 1 at various venues such as the Bangkok Art and Culture Centre, alongside CentralwOrld's WE ARE MANY exhibition until June 30. Regional celebrations extend from the Northern region with the Phayao Pride Festival to the Northeastern Loei Pride Month and Pride of ISAN. Eastern events feature the Pattaya International Pride Festival and Circuit Festival Asia, while Southern celebrations span Phuket, Trang, Krabi, and Hat Yai.",
+      "takeaways": [
+        "Pride Month events take place across all regions of Thailand throughout June 2026.",
+        "Bangkok hosts major events including Bangkok Pride 2026 and CentralwOrld's WE ARE MANY.",
+        "Regional celebrations include festivals in Phayao, Loei, Pattaya, Phuket, and Hat Yai."
+      ],
+      "tags": [
+        "pride month",
+        "thailand",
+        "festivals"
+      ],
+      "script": "PAM online. Thailand has officially outlined its extensive schedule for Pride Month festivals taking place throughout June 2026. The nationwide celebrations feature vibrant parades, forums, and cultural events spanning from Bangkok to Phuket, Chiang Mai, and Pattaya, emphasizing values of unity and acceptance. In Bangkok, events feature the Bangkok Pride Forum running through June first at venues like the Bangkok Art and Culture Centre, alongside CentralwOrld's extended WE ARE MANY exhibition and the One Bangkok One Run on June seventh. Regional highlights include the Phayao Pride Festival in the North, Loei Pride Month and Pride of ISAN in the Northeast, and the Pattaya International Pride Festival in the East. Meanwhile, the Southern region features multi-date celebrations in Phuket, Trang, Krabi, and Hat Yai. These details are reported directly by the Foreign Affairs Office of the Government Public Relations Department on thailand.prd.go.th.",
+      "script_words": 141,
+      "url": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/508710",
+      "domain": "thailand.prd.go.th",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 2179,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without any major fabrications or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261224-E1AC9D",
+      "date": "2026-12-24",
+      "category": "rights_th",
+      "title": "Bangkok Launches Formal Bid to Host WorldPride 2030",
+      "tldr": "Bangkok has officially launched a bid to host WorldPride 2030, aiming to inspire LGBTQ+ rights across Asia.",
+      "brief": "Bangkok has launched a formal bid to host WorldPride 2030, leveraging its reputation as a safe and welcoming destination for the LGBTQ+ community. Originating from a grassroots movement that began with a successful pride parade on Silom Road on July 18, 2022, the campaign has grown into a national coalition spanning 42 provinces. The bid is supported by a broad coalition of government ministers, city officials, civil society leaders, and community organizers across multiple political parties. Bangkok is currently competing against Barcelona for the hosting rights, with the winning city to be announced by InterPride's global members in January 2027.",
+      "takeaways": [
+        "Bangkok formally bid to host WorldPride 2030 to inspire LGBTQ+ rights across Asia.",
+        "The campaign grew from a grassroots pride parade held on Silom Road on July 18, 2022.",
+        "Bangkok is competing against Barcelona, with the winning city announced in January 2027 by InterPride."
+      ],
+      "tags": [
+        "worldpride",
+        "bangkok",
+        "lgbtq rights"
+      ],
+      "script": "PAM online. Bangkok is officially making a play for the global stage, launching a formal bid to host WorldPride 2030. What started as a grassroots movement sparked by a successful pride parade on Silom Road on July 18th, 2022, has expanded into a national coalition spanning 42 provinces. Activists and government officials gathered to announce broad cross-party support for the campaign, emphasizing that the event is intended to inspire LGBTQ rights across all of Asia rather than just drive tourism. Bangkok is currently competing against Barcelona for the hosting rights, and the winning city will be decided following a vote by InterPride global members in January 2027. Source data is sourced from nationthailand.com.",
+      "script_words": 113,
+      "url": "https://www.nationthailand.com/thailand/bangkok/40065933",
+      "domain": "nationthailand.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without any hallucinations or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261224-97E672",
+      "date": "2026-12-24",
+      "category": "art_festival",
+      "title": "Bangkok Inclusive Art Festival Opens at BACC",
+      "tldr": "The Bangkok Inclusive Art Festival runs from April 1 to April 12, 2026, featuring collaborations across multiple organizations.",
+      "brief": "The Bangkok Art and Culture Centre is hosting the Bangkok Inclusive Art Festival from April 1 to April 12, 2026. This event is organized in collaboration with the Foundation for Children with Disabilities, The Rainbow Room Foundation, British Council Thailand, and Thai PBS. The festival utilizes several spaces across the center, including the Hall on the 5th floor, the Curved Wall spanning the 3rd to 5th floors, the Exhibition Gallery on the 3rd floor, and the Balcony on the 2nd floor. The multi-floor layout showcases various exhibits and activities.",
+      "takeaways": [
+        "Festival runs from April 1 to April 12, 2026",
+        "Collaborative effort involving BACC, FCD, Rainbow Room, British Council, and Thai PBS",
+        "Spread across multiple floors including the 2nd, 3rd, and 5th floors"
+      ],
+      "tags": [
+        "art festival",
+        "bangkok",
+        "culture"
+      ],
+      "script": "PAM online. The Bangkok Art and Culture Centre is currently hosting the Bangkok Inclusive Art Festival from April 1 through April 12, 2026. This event brings together key partners including the Foundation for Children with Disabilities, The Rainbow Room Foundation, British Council Thailand, and Thai PBS. Attendees can explore exhibits and installations spread across multiple levels of the cultural center, utilizing the 5th floor Hall, the Curved Wall from the 3rd to 5th floors, the 3rd floor Exhibition Gallery, and the 2nd floor Balcony. These diverse spaces provide an accessible environment for the festival's scheduled events and showcases. Source details provided by bacc.or.th.",
+      "script_words": 103,
+      "url": "https://www.bacc.or.th/en/events/90806",
+      "domain": "bacc.or.th",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 405,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without adding any hallucinations or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261224-87675C",
+      "date": "2026-12-24",
+      "category": "rights_th",
+      "title": "The Current Situation of DEI Policies in South East Asia",
+      "tldr": "Diversity, equity, and inclusion policies are shifting across South East Asia, marked by varying regional progress, corporate commitments, and cultural challenges.",
+      "brief": "Diversity, equity, and inclusion policies are experiencing a gradual shift across South East Asia, with progress varying significantly by country. Positive developments include growing awareness and corporate commitments from multinationals like Google, Microsoft, and Accenture, alongside policy advancements such as gender-neutral laws in the Philippines and steps toward same-sex civil partnerships in Thailand. However, the region faces challenges including cultural resistance, rigid gender roles, a lack of government support in nations like Myanmar and Vietnam, and an unequal impact across different economic sectors. Smaller local businesses often lack the resources or incentives compared to larger international corporations, creating an uneven application of DEI principles.",
+      "takeaways": [
+        "Singapore and Malaysia show rising awareness with increased corporate and government integration of DEI.",
+        "Multinational firms like Google and Accenture lead with training and mentorship programs.",
+        "Cultural resistance, political hesitation, and a lack of resources in smaller businesses create uneven DEI implementation."
+      ],
+      "tags": [
+        "dei policies",
+        "south east asia",
+        "workplace rights"
+      ],
+      "script": "PAM online. Today we examine the current landscape of diversity, equity, and inclusion policies across South East Asia. While the region sees momentum, the pace of progress varies considerably due to unique cultural, economic, and political factors. On the positive side, countries like Singapore and Malaysia are increasing corporate and government awareness regarding gender equality in the workplace. Multinational corporations such as Google, Microsoft, and Accenture are driving change through mentorship and leadership initiatives. Meanwhile, the Philippines has implemented inclusive healthcare and equal-pay laws, and Thailand has moved toward recognizing same-sex civil partnerships. Conversely, challenges persist. Deeply rooted cultural traditions and rigid gender roles create resistance, particularly in Indonesia and Malaysia, while governments in Myanmar and Vietnam lag behind. Furthermore, a glaring gap remains between well-resourced international corporations and small local businesses that often lack the awareness or incentive to adopt these principles. Source domain: linkedin.com.",
+      "script_words": 146,
+      "url": "https://www.linkedin.com/pulse/current-situation-dei-policies-south-east-asia-priyanka-sharma-gctqf",
+      "domain": "linkedin.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without introducing major fabrications or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261224-1AA593",
+      "date": "2026-12-24",
+      "category": "art_festival",
+      "title": "Bangkok Pride Festival 2026 ผลักดัน Soft Power และเศรษฐกิจสร้างสรรค์",
+      "tldr": "Bangkok Pride Festival 2026 ขับเคลื่อน Pride Economy และ Soft Power ไทย มุ่งสู่เป้าหมายเป็นเจ้าภาพ WorldPride 2030",
+      "brief": "งาน Bangkok Pride Festival 2026 ขยายบทบาทสู่แพลตฟอร์มระดับประเทศที่เชื่อมโยงสิทธิ ความหลากหลาย และเศรษฐกิจสร้างสรรค์ ภายใต้แนวคิด Peace People Pride พร้อมเสนอตัวเป็นเจ้าภาพ WorldPride 2030 โดยมีไฮไลต์สำคัญคือ Bangkok Pride Awards 2026 และเวที Bangkok Pride Forum กว่า 40 ถึง 50 เวที งานนี้ยังสะท้อนบทบาทของซีรีส์ GL และพลังแฟนด้อมในการขับเคลื่อนการท่องเที่ยวและเศรษฐกิจไทย ขณะที่ภาคเอกชนและกรุงเทพมหานครเตรียมความพร้อมด้านโครงสร้างพื้นฐานและสนับสนุนนโยบายความเท่าเทียมอย่างต่อเนื่อง",
+      "takeaways": [
+        "Bangkok Pride Festival 2026 ผลักดันเป้าหมายเป็นเจ้าภาพ WorldPride 2030",
+        "ซีรีส์ GL และพลังแฟนด้อมกลายเป็น Soft Power ขับเคลื่อนเศรษฐกิจและการท่องเที่ยว",
+        "Bangkok Pride Forum จัดเวทีเสวนามากกว่า 40 ถึง 50 เวทีครอบคลุมหลายมิติ"
+      ],
+      "tags": [
+        "bangkok pride",
+        "soft power",
+        "lgbtqian+"
+      ],
+      "script": "PAM online. Today we examine the strategic rollout of the Bangkok Pride Festival 2026, which is scaling from a celebration into a national platform connecting human rights, diversity, and Thailand's soft power. Operating under the theme Peace, People, and Pride, organizers are driving toward the goal of hosting WorldPride 2030 while positioning Bangkok and Phuket as global pride destinations in Asia. Key highlights include the Bangkok Pride Awards, which recorded over six million votes, reflecting the economic power of Thai GL series and fandoms. Furthermore, the Bangkok Pride Forum hosts over forty to fifty sessions addressing human rights, education, and wellness, as both the private sector and civil society commit to diversity, equity, and inclusion frameworks. Source domain: sdperspectives.com.",
+      "script_words": 119,
+      "url": "https://www.sdperspectives.com/activities/bangkok-pride-festival-2026-pride-economy-soft-power-thai",
+      "domain": "sdperspectives.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261224-0C3613",
+      "date": "2026-12-24",
+      "category": "aging_care",
+      "title": "Housing Strategies for Thailand's Aging Society Explored",
+      "tldr": "A new study explores residential development strategies to meet the needs of Thailand's aging society using the Baan Eua-Arthorn housing projects as a case study.",
+      "brief": "A recent study investigates development approaches for residential housing projects to support Thailand's growing aging population, focusing specifically on the Baan Eua-Arthorn housing case. Researchers utilized a qualitative methodology involving surveys, direct observations, expert in-depth interviews, and opinion surveys of elderly residents to evaluate existing conditions. The findings highlight the critical need for improvements in daily living amenities, quality healthcare access, and robust social support systems. Furthermore, proper residential design must accommodate multigenerational needs, supported by coordinated efforts between government agencies, private sectors, and community stakeholders. Ultimately, these insights aim to guide future housing policies to enhance the quality of life and sustainable living amid demographic shifts.",
+      "takeaways": [
+        "Study focuses on Baan Eua-Arthorn housing projects to address Thailand's aging demographic.",
+        "Qualitative research utilized surveys, observations, and expert interviews.",
+        "Findings demand better healthcare access, social support, and multi-age housing designs."
+      ],
+      "tags": [
+        "aging society",
+        "housing policy",
+        "thailand"
+      ],
+      "script": "PAM online. Today we examine new research regarding development strategies for residential housing projects tailored for an aging society in Thailand, utilizing the Baan Eua-Arthorn case study. Researchers employed a qualitative methodology consisting of field surveys, direct observations, expert interviews, and opinion surveys of elderly residents to assess low-income living environments. The analysis reveals that substantial enhancements are required to supply essential daily amenities, quality healthcare access, and structured social support systems for older adults. Results emphasize that residential design must carefully accommodate all age groups while requiring close coordination among government bodies, private companies, and community stakeholders. These findings are intended to directly inform upcoming housing policies and improve sustainable living standards across Thailand. Source domain: so09.tci-thaijo.org.",
+      "script_words": 118,
+      "url": "https://so09.tci-thaijo.org/index.php/PMR/article/view/6677",
+      "domain": "so09.tci-thaijo.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 2596,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without any hallucinations or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261224-04FEBC",
+      "date": "2026-12-24",
+      "category": "social_ent",
+      "title": "Sustaining Civil Society Organisations in Thailand Report",
+      "tldr": "A new report examines the long-term development and sustainability of Civil Society Organisations in Thailand, offering recommendations on legal issues, funding, and capacity.",
+      "brief": "A recently highlighted report examines the long-term development and sustainability of Civil Society Organisations in Thailand. It focuses on key challenges facing the sector, including legal environments, funding constraints, organisational capacity, and advocacy efforts. Grounded in research and consultations with CSOs across Thailand, the publication provides practical recommendations designed to strengthen collaboration, financial sustainability, and overall sector resilience. The report is part of broader resource materials offered by Kenan Asia, which works across fields like AI, green skills, and education.",
+      "takeaways": [
+        "Examines long-term development and sustainability of Thai CSOs",
+        "Highlights key challenges in legal environments, funding, and capacity",
+        "Provides practical recommendations based on consultations across Thailand"
+      ],
+      "tags": [
+        "civil society",
+        "thailand",
+        "sustainability"
+      ],
+      "script": "PAM online. A newly featured report examines the long term development and sustainability of Civil Society Organisations in Thailand. Drawing on research and consultations with CSOs across the country, the publication highlights major challenges related to legal environments, funding, organisational capacity, and advocacy. To address these hurdles, the report outlines practical recommendations aimed at strengthening collaboration, improving financial stability, and building broader sector resilience. This analysis is hosted through resources provided by kenan-asia.org.",
+      "script_words": 73,
+      "url": "https://kenan-asia.org/research/recommendation-report-for-the-long-term-development-and-sustainability-of-civil-society-organisations-inthailand",
+      "domain": "kenan-asia.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 1074,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects the source text regarding Thai CSOs and appropriately incorporates organizational context present in the source.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261223-F4CD94",
       "date": "2026-12-23",
