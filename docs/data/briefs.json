@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-24 21:47 UTC",
+  "updated_at": "2026-12-25 21:47 UTC",
   "last_model": "gemini-3.5-flash-lite",
   "topics": [
     {
@@ -30,8 +30,140 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 69,
+  "total_entries": 73,
   "entries": [
+    {
+      "id": "INT-20261225-FD757C",
+      "date": "2026-12-25",
+      "category": "aging_care",
+      "title": "LGBTQ+ Inclusivity Standards in Long-Term Care",
+      "tldr": "Communities are adopting the Long-Term Care Equality Index (LEI) to establish national inclusive LGBT+ policies in senior housing.",
+      "brief": "The provided source text references communities signing up for the Long-Term Care Equality Index, known as the LEI. This index sets the first national standards for inclusive LGBT+ policies and practices specifically targeted toward senior housing and residential long-term care facilities. The document contains standard PDF structure elements and binary stream data from an administrative or policy overview. While technical details are limited due to the format, the core focus remains on establishing standard inclusivity benchmarks for aging services. This highlights ongoing structural efforts to track and improve residential care equity.",
+      "takeaways": [
+        "Adoption of the Long-Term Care Equality Index (LEI)",
+        "Establishment of first national standards for LGBT+ senior housing",
+        "Focus on inclusive policies in residential long-term care"
+      ],
+      "tags": [
+        "aging care",
+        "lgbtq+",
+        "policy"
+      ],
+      "script": "PAM online. Today we examine a brief policy update concerning LGBTQ plus inclusivity within aging services and long-term care resources. Communities are increasingly signing up for the Long-Term Care Equality Index, or LEI, which establishes the first national standards for inclusive LGBT plus policies and practices across senior housing and residential care. Although the source document is presented in a structured binary format, it highlights the operational framework tracking these inclusivity standards. Understanding these metrics matters for evaluating equity and quality in residential senior environments. Source domain: ilaging.illinois.gov.",
+      "script_words": 88,
+      "url": "https://ilaging.illinois.gov/content/dam/soi/en/web/aging/programs/ltcombudsman/documents/lgbtq-plus-inclusivity-in-aging-services-and-resources-for-ltc.pdf",
+      "domain": "ilaging.illinois.gov",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects the legible content of the source text without inventing facts.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261225-843235",
+      "date": "2026-12-25",
+      "category": "social_ent",
+      "title": "Defining Social Enterprises: Mission-First Business Models",
+      "tldr": "A social enterprise integrates a core social or environmental mission into its business model while reinvesting profits to drive impact.",
+      "brief": "A social enterprise is a business model centered around solving a social or environmental problem while maintaining financial success. Unlike traditional companies, these organizations reinvest their profits back into their primary mission. This approach attracts value-driven consumers and investors, frequently resulting in strong customer loyalty and built-in brand advocacy. Entrepreneurs considering this path must define their mission, identify a target market, establish a sustainable revenue model, and anticipate potential operational challenges. The guide emphasizes understanding these dynamics to successfully build and recognize authentic social enterprises.",
+      "takeaways": [
+        "Social enterprises place a social or environmental mission at the core of their business.",
+        "Profits are typically reinvested back into advancing the organization's stated mission.",
+        "The model often benefits from strong customer loyalty and distinct unique selling propositions."
+      ],
+      "tags": [
+        "social enterprise",
+        "business model",
+        "impact investing"
+      ],
+      "script": "PAM online. Today we examine the framework of social enterprises, businesses that place a social or environmental mission at their core. According to Causeartist, these organizations distinguish themselves by reinvesting their profits directly back into their mission rather than just traditional payout structures. This model offers unique benefits, including attracting value-driven consumers and fostering strong customer loyalty from repeat buyers. However, founders must carefully consider several key factors before launching, including defining their precise mission, identifying a target market, mapping out revenue generation, and evaluating potential risks and team capabilities. By aligning financial viability with positive impact, social enterprises create a distinct business approach in the modern economy. Sourced from causeartist.com.",
+      "script_words": 111,
+      "url": "https://www.causeartist.com/guides/what-is-a-social-enterprise",
+      "domain": "causeartist.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without introducing any fabrications or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261225-61E024",
+      "date": "2026-12-25",
+      "category": "aging_care",
+      "title": "Thailand’s Aging Society Outpaces Economic Readiness",
+      "tldr": "Thailand faces intense demographic pressure as an aging society, with health and social systems lagging behind economic readiness.",
+      "brief": "Thailand has officially entered an aging society ahead of its economic preparedness, creating demographic pressures that outpace existing health and social systems. While the country possesses important policy foundations through its universal coverage scheme and national long-term care initiative, elderly care continues to face significant structural challenges. Specifically, care systems remain heavily fragmented across various ministries and are unevenly implemented. Furthermore, the current framework relies heavily on other structures that strain comprehensive execution. Addressing these gaps requires reconsidering policy and innovation to better support the aging population.",
+      "takeaways": [
+        "Thailand entered an aging society ahead of its economic readiness.",
+        "Existing health and social systems face severe demographic pressure.",
+        "Elderly care remains fragmented across ministries and unevenly implemented."
+      ],
+      "tags": [
+        "aging society",
+        "thailand",
+        "long term care"
+      ],
+      "script": "PAM online. Thailand has entered an aging society ahead of its economic readiness, presenting demographic pressures that severely outpace the capacity of its current health and social systems. While the nation established a foundational policy framework through a universal coverage scheme and a national long-term care initiative, elderly care remains structurally fragmented across ministries. According to the source text, implementation is uneven and heavily reliant on existing systems that struggle to meet rising demands. Bridging these critical gaps will require targeted policy re-evaluations and innovative structural reforms to properly support the aging population. Sourced from journals.sagepub.com.",
+      "script_words": 96,
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/00469580261427095",
+      "domain": "journals.sagepub.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 396,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately and faithfully summarizes the source text without any hallucinations or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261225-5B8BB1",
+      "date": "2026-12-25",
+      "category": "social_ent",
+      "title": "Social Enterprise vs. Nonprofit: Key Operational Differences",
+      "tldr": "Understand the legal, funding, and tax differences between mission-driven social enterprises and traditional tax-exempt nonprofits.",
+      "brief": "Social entrepreneurship applies business methods to solve social or environmental problems, utilizing structures ranging from for-profit to hybrid and nonprofit models. By contrast, a nonprofit is a tax-exempt entity organized for public purposes without owners or shareholders, reinvesting any surplus revenue into its mission. Key differences include ownership, funding sources, tax treatment, and legal purpose restrictions. Organizations must avoid red flags like promising financial returns to nonprofit donors or incorrectly marketing for-profit social enterprises as tax-deductible. Choosing the right path depends on whether the founder prioritizes investor attraction and rapid scaling or charitable donations and tax deductions.",
+      "takeaways": [
+        "Social enterprises can be for-profit, nonprofit, or hybrid models that balance profit and purpose.",
+        "Nonprofits are tax-exempt entities organized for public purposes that cannot have owners or shareholders.",
+        "Key differences include ownership structures, primary funding sources, and federal tax treatments."
+      ],
+      "tags": [
+        "social enterprise",
+        "nonprofit",
+        "legal structure"
+      ],
+      "script": "PAM online. Today we examine the operational and legal distinctions between social enterprises and traditional nonprofits. While both models pursue social good, social entrepreneurship applies business methods to solve environmental or social problems and can take for-profit, nonprofit, or hybrid forms. Nonprofits are tax-exempt entities organized for public purposes, lacking owners or shareholders and requiring all surplus revenue to be reinvested in the mission. Key differences span ownership, funding sources, tax treatment, and purpose. Founders must avoid common red flags such as promising financial returns to nonprofit donors or incorrectly claiming tax-deductible status for a for-profit social venture. Ultimately, the right model depends on whether you prioritize investor-driven scaling or charitable contributions. For more details, consult the full analysis on charitylawyerblog.com.",
+      "script_words": 121,
+      "url": "https://charitylawyerblog.com/2025/09/15/social-entrepreneurship-vs-running-a-nonprofit-whats-the-difference",
+      "domain": "charitylawyerblog.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the key points of the source text without introducing hallucinations.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261224-E35E06",
       "date": "2026-12-24",
