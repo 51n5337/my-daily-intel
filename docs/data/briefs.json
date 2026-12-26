@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-25 21:47 UTC",
+  "updated_at": "2026-12-26 20:37 UTC",
   "last_model": "gemini-3.5-flash-lite",
   "topics": [
     {
@@ -30,8 +30,136 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 73,
+  "total_entries": 77,
   "entries": [
+    {
+      "id": "INT-20261226-FA24CD",
+      "date": "2026-12-26",
+      "category": "rights_th",
+      "title": "Voices of Pride: How LGBTIQ+ activists in Thailand are ...",
+      "tldr": "Jun 4, 2025 · Pride is rooted in resistance and resilience, driven by the enduring pursuit of equal rights, dignity and inclusion. In Thailand, LGBTIQ+ activists are reshaping thei",
+      "brief": "Jun 4, 2025 · Pride is rooted in resistance and resilience, driven by the enduring pursuit of equal rights, dignity and inclusion. In Thailand, LGBTIQ+ activists are reshaping their communities with...",
+      "takeaways": [
+        "Source: thailand.un.org"
+      ],
+      "tags": [
+        "rights_th"
+      ],
+      "script": "Voices of Pride: How LGBTIQ+ activists in Thailand are .... Jun 4, 2025 · Pride is rooted in resistance and resilience, driven by the enduring pursuit of equal rights, dignity and inclusion. In Thailand, LGBTIQ+ activists are reshaping their communities with...",
+      "script_words": 41,
+      "url": "https://thailand.un.org/en/295624-voices-pride-how-lgbtiq-activists-thailand-are-creating-safer-stronger-communities",
+      "domain": "thailand.un.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects the introductory content of the source text without inventing any false claims.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261226-EF66BD",
+      "date": "2026-12-26",
+      "category": "rights_th",
+      "title": "Examining LGBT+ Rights, Legal Progress, and Social Realities in Thailand",
+      "tldr": "Thailand is widely seen as LGBT-friendly with a vibrant scene and newly legalized same-sex marriage, though legal gaps in gender recognition remain.",
+      "brief": "Thailand is known as one of Asia's most friendly places for the LGBT+ community, decriminalizing homosexuality in 1956 and introducing labor acts to protect workers from discrimination. In September 2024, the king officially signed a same-sex marriage bill into law, making Thailand the first country in Southeast Asia to do so. However, health authorities only stopped classifying LGBT+ as a mental illness in 2021, and several legal hurdles remain. The 2017 Constitution lacks mentions of sexual orientation and gender identity, non-binary genders are not recognized, and transgender individuals cannot legally change their gender on official ID forms without surgery constraints. Despite these gaps, major cities host vibrant scenes, with Bangkok ranked 14th on Out Traveler's list of the world's gayest cities in 2023.",
+      "takeaways": [
+        "Thailand became the first Southeast Asian country to legalize same-sex marriage in September 2024.",
+        "Homosexuality was decriminalized in 1956, and labor acts protect LGBT+ workers from workplace discrimination.",
+        "Legal gaps persist, including a lack of non-binary gender recognition and no sexual orientation mentions in the 2017 Constitution."
+      ],
+      "tags": [
+        "lgbtq",
+        "thailand",
+        "human rights"
+      ],
+      "script": "PAM online. Today we examine the state of LGBT+ rights and social acceptance in Thailand, where progress coexists with ongoing legal hurdles. While the country decriminalized homosexuality back in 1956 and features workplace discrimination protections, significant milestones have occurred recently. Most notably, in September 2024, the king officially signed the same-sex marriage bill into law, making Thailand the first nation in Southeast Asia to recognize gay marriage. Yet, health authorities only stopped classifying LGBT+ as a mental illness in 2021. Legal gaps remain prominent, as the 2017 Constitution omits sexual orientation and gender identity, non-binary genders lack recognition, and official IDs do not reflect gender affirmation changes. Despite these legislative challenges, Thailand maintains a reputation as one of Asia's most LGBT-friendly regions, boasting an open scene with Bangkok ranked fourteenth on Out Traveler's list of the world's gayest cities in 2023. Source domain: expatica.com.",
+      "script_words": 144,
+      "url": "https://www.expatica.com/th/civil/rights/thailand-lgbt-2172862",
+      "domain": "expatica.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without introducing any major contradictions or fabrications.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261226-81480E",
+      "date": "2026-12-26",
+      "category": "art_festival",
+      "title": "Bangkok Pride Festival 2026 Set Under 'Patch the World' Theme",
+      "tldr": "Bangkok Pride Festival 2026 will feature a five-day lineup of parades, performances, forums, and drag showcases under the theme 'Patch the World with Pride.'",
+      "brief": "The Bangkok Pride Festival 2026 has been announced with the overarching theme 'Patch the World with Pride.' Spanning five days, the festival connects various communities, cultures, and conversations throughout the city. Attendees can expect a diverse schedule of events including parades, live performances, discussion forums, drag showcases, and large-scale public celebrations. This major cultural event highlights community engagement and public festivities across Bangkok.",
+      "takeaways": [
+        "Five-day festival duration across Bangkok",
+        "Theme is 'Patch the World with Pride'",
+        "Includes parades, performances, forums, and drag showcases"
+      ],
+      "tags": [
+        "art festival",
+        "bangkok pride",
+        "culture"
+      ],
+      "script": "PAM online. Bangkok is preparing to host the Bangkok Pride Festival 2026 under the vibrant theme Patch the World with Pride. The five-day festival is designed to weave together diverse communities, cultures, and conversations through a robust lineup of events. Attendees can look forward to traditional parades, live performances, insightful forums, energetic drag showcases, and large-scale public celebrations spanning across the city. This upcoming cultural gathering emphasizes unity and public engagement. Source domain: lifestyleasia.com.",
+      "script_words": 74,
+      "url": "https://www.lifestyleasia.com/bk/whats-on/events-whats-on/bangkok-pride-festival-2026-dates-events-parade-details-and-everything-else-to-know",
+      "domain": "lifestyleasia.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 247,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any facts or contradicting the details.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261226-0A4E7E",
+      "date": "2026-12-26",
+      "category": "rights_th",
+      "title": "Gay Pride 2027 World Calendar Preview Announced",
+      "tldr": "The 2027 global Gay Pride calendar opens in Sydney on March 6 and extends through the fall with major international events.",
+      "brief": "Gay Pride is highlighted as the largest recurring human-rights celebration globally, drawing widespread international participation. The 2027 calendar begins in Sydney with the Mardi Gras on Oxford Street scheduled for March 6. The global schedule continues through the fall season, featuring Taipei in late October as Asia's largest Pride celebration. Additional events noted on the calendar include gatherings in Palm Springs and Rio de Janeiro. This schedule outlines the ongoing worldwide trajectory of human-rights demonstrations.",
+      "takeaways": [
+        "Gay Pride is identified as the largest recurring human-rights celebration on Earth.",
+        "The 2027 global calendar opens in Sydney with Mardi Gras on Oxford Street on March 6.",
+        "Events extend through the fall, including Taipei in late October, Palm Springs, and Rio de Janeiro."
+      ],
+      "tags": [
+        "gay pride",
+        "human rights",
+        "events calendar"
+      ],
+      "script": "PAM online. The global Gay Pride calendar for 2027 has been outlined, marking what is described as the largest recurring human-rights celebration on Earth. According to the schedule, the year opens in Sydney where Mardi Gras illuminates Oxford Street on March 6. The demonstrations and celebrations continue through the fall, highlighting Taipei in late October as Asia's biggest Pride event, alongside gatherings in Palm Springs and Rio de Janeiro. This international schedule reflects the extensive scale of annual human-rights demonstrations worldwide. Source domain: misterbandb.com.",
+      "script_words": 84,
+      "url": "https://www.misterbandb.com/gay-pride",
+      "domain": "misterbandb.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 408,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 3,
+        "reason": "judge_unavailable:HTTPError",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261225-FD757C",
       "date": "2026-12-25",
