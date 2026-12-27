@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-26 20:37 UTC",
+  "updated_at": "2026-12-27 21:14 UTC",
   "last_model": "gemini-3.5-flash-lite",
   "topics": [
     {
@@ -30,8 +30,74 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 77,
+  "total_entries": 79,
   "entries": [
+    {
+      "id": "INT-20261227-E85BFA",
+      "date": "2026-12-27",
+      "category": "social_ent",
+      "title": "Nonprofit Business Model Canvas for Social Enterprise",
+      "tldr": "A Business Model Canvas adaptation for nonprofits and social enterprises, separating beneficiaries and funders while balancing impact alongside revenue.",
+      "brief": "The nonprofit Business Model Canvas addresses a structural challenge where the person served is typically not the person paying, requiring distinct segments, value propositions, channels, and relationship models. Blurring beneficiaries and funders can lead to unfunded programmes or mission-distorting funding. The framework treats impact measurement as a key activity rather than administrative overhead, since funders purchase measurable impact. It also highlights the need to diversify revenue streams to avoid concentration risk, noting that earned income from fees, training, or trading can provide independence from grant cycles.",
+      "takeaways": [
+        "Keep beneficiaries and funders as separate customer segments with distinct value propositions",
+        "Treat impact measurement as a key activity to satisfy funder demands",
+        "Diversify revenue streams and build earned income to reduce grant concentration risk"
+      ],
+      "tags": [
+        "social enterprise",
+        "nonprofit",
+        "business model"
+      ],
+      "script": "PAM online. Today we examine a specialized Business Model Canvas adaptation tailored for nonprofits and social enterprises. The framework tackles a core structural challenge: the person receiving the service is usually not the person paying for it. Consequently, organizations must maintain separate segments, value propositions, channels, and relationship models for beneficiaries and funders. Blurring these lines risks creating programmes nobody funds or accepting funding that distorts the mission. The model highlights that funders ultimately buy measurable impact, making impact evaluation a critical key activity rather than mere administrative overhead. Furthermore, organizations are advised to diversify their revenue streams to avoid relying too heavily on a single grant, noting that earned income through fees, training, or trading helps secure independence from traditional grant cycles. Source domain: onepagecanvas.com.",
+      "script_words": 126,
+      "url": "https://onepagecanvas.com/business-model-canvas/examples/nonprofit",
+      "domain": "onepagecanvas.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any false facts or contradicting the original content.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261227-0E3A10",
+      "date": "2026-12-27",
+      "category": "art_festival",
+      "title": "Thailand Announces Nationwide Pride Month Festivals for 2026",
+      "tldr": "Thailand has scheduled a comprehensive lineup of Pride Month festivals across its central, northern, northeastern, eastern, and southern regions for 2026.",
+      "brief": "Thailand is preparing to host nationwide celebrations for Pride Month 2026 with a diverse series of events spanning multiple regions. Bangkok events include the Bangkok Pride Parade themed Patch the World with Peace, alongside awards, forums, and runs scheduled throughout late May and June. Regional celebrations are also planned, featuring the Chiang Mai and Phayao festivals in the north, Loei and Nakhon Ratchasima in the northeast, Pattaya in the east, and multiple events across Phuket, Trang, Krabi, and Songkhla in the south. These festivals highlight cultural and community gatherings across the country throughout May and June 2026.",
+      "takeaways": [
+        "Bangkok hosts major events including the Pride Parade on May 31, 2026, and multi-day forums.",
+        "Northern celebrations feature events in Chiang Mai and Phayao spanning late May and June.",
+        "Southern locations like Phuket, Trang, Krabi, and Hat Yai host varied events throughout June 2026."
+      ],
+      "tags": [
+        "pride month",
+        "thailand",
+        "festivals"
+      ],
+      "script": "PAM online. Thailand is preparing to host an extensive lineup of celebrations for Pride Month 2026 across multiple regions of the country. In Bangkok, events include the Bangkok Pride Parade on May 31 running from Silom Road to Thephasadin Stadium, alongside forums and awards at venues like the Bangkok Art and Culture Centre and Siam Paragon. Northern celebrations feature the Chiang Mai Pride Festival in late May and the Phayao Pride Festival in late June. Northeastern venues will host Loei Pride Month and Pride of ISAN at The Mall Korat. Meanwhile, eastern events bring the Pattaya International Pride Festival and Circuit Festival Asia to Chon Buri. Southern regions also feature robust programming with events scheduled in Phuket, Trang, Krabi, and Hat Yai throughout May and June 2026. This extensive nationwide schedule highlights widespread cultural engagement across Thailand. Details provided by thailand.go.th.",
+      "script_words": 141,
+      "url": "https://thailand.go.th/issue-focus-detail/pride-month-festivals-2026-in-thailand",
+      "domain": "thailand.go.th",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 2023,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the Pride Month festivals in Thailand for 2026 based entirely on the source text without introducing hallucinations.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261226-FA24CD",
       "date": "2026-12-26",
