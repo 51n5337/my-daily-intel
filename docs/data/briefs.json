@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-27 21:14 UTC",
+  "updated_at": "2026-12-29 00:51 UTC",
   "last_model": "gemini-3.5-flash-lite",
   "topics": [
     {
@@ -30,8 +30,206 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 79,
+  "total_entries": 85,
   "entries": [
+    {
+      "id": "INT-20261229-8E8245",
+      "date": "2026-12-29",
+      "category": "aging_care",
+      "title": "Evidence-Based Recommendations for LGBTQ Older Adults in LTC",
+      "tldr": "An integrative literature review synthesizes 20 studies to provide best-practice recommendations for caring for LGBTQ older adults in long-term care facilities.",
+      "brief": "A study published in an open access journal examines the challenges faced by lesbian, gay, bisexual, transgender, and queer older adults who rely more heavily on long-term care facilities due to living alone and having less familial support. Researchers conducted an integrative literature review of twenty eligible studies published between 2000 and 2019 to identify gaps and form evidence-based recommendations. Findings reveal that LGBTQ participants often fear discrimination, leading to identity invisibility, and highlight the need for staff training and community networks. Meanwhile, long-term care staff reported mixed experiences and training deficits regarding inclusive practices. To address these issues, participants and staff recommend revising policies and forms, providing widespread education, and securing leadership involvement to drive cultural and practical change.",
+      "takeaways": [
+        "LGBTQ older adults often rely on long-term care due to living alone and lacking family support.",
+        "Fear of discrimination in facilities frequently leads to the invisibility of identities.",
+        "Staff training deficits, policy revisions, and leadership involvement are key recommendations."
+      ],
+      "tags": [
+        "aging care",
+        "lgbtq health",
+        "long term care"
+      ],
+      "script": "PAM online. Today we examine new evidence regarding long-term care settings and LGBTQ older adults. Research shows that LGBTQ older adults are more likely to live alone and have less familial support, driving a disproportionate reliance on long-term care facilities as they age. An integrative literature review analyzed twenty studies from 2000 to 2019 to establish best-practice guidelines. The findings indicate that LGBTQ participants frequently fear discrimination, which forces them to keep their identities invisible. Staff reported mixed experiences with inclusive practices alongside notable training deficits. Recommendations from both groups include revising policies and forms, implementing widespread education, and securing leadership involvement to shift facility culture. This work calls for long-term care settings to uniformly adopt equitable practices. Source domain: pmc.ncbi.nlm.nih.gov.",
+      "script_words": 121,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8681815",
+      "domain": "pmc.ncbi.nlm.nih.gov",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 2908,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any false facts or contradicting the original article.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261229-88561D",
+      "date": "2026-12-29",
+      "category": "social_ent",
+      "title": "4 Key Facts Nonprofits Should Know About Social Enterprises",
+      "tldr": "Discover how social enterprises help nonprofits generate stable funding while maintaining their core mission through market-driven business models.",
+      "brief": "Finding stable funding remains a constant challenge for nonprofits and social entrepreneurs. Social enterprises blend the social mission of nonprofits with a market-driven business approach. Importantly, a social enterprise is an ideology rather than a specific legal structure, meaning both nonprofits and for-profit companies can adopt it. Successful models generally fall into three categories: product organizations, service organizations, and marketplace organizations. Ultimately, these initiatives improve community financial health by creating sustainable income sources as they grow.",
+      "takeaways": [
+        "Social enterprises combine nonprofit social missions with market-driven business strategies.",
+        "The concept is an ideology rather than a standalone legal structure for organizations.",
+        "Common models include product, service, and marketplace organizations."
+      ],
+      "tags": [
+        "social enterprise",
+        "nonprofit",
+        "funding"
+      ],
+      "script": "PAM online. Today we examine four essential insights for nonprofits exploring social enterprises as a funding solution. Authored by Thomas Rinaldi via GlobalGiving, the piece highlights how social enterprises merge a mission-driven focus with a market-based business approach. Crucially, a social enterprise is not a distinct legal structure, but an ideology accessible to both nonprofits and for-profit entities. Organizations typically adopt one of three models: product enterprises like d.light offering solar solutions, service enterprises like Uplift Mutual providing micro-health insurance, or marketplace models like GlobalGiving connecting donors and nonprofits. As these enterprises expand, they foster sustainable community income and strengthen overall financial health. Source domain: globalgiving.org.",
+      "script_words": 106,
+      "url": "https://www.globalgiving.org/learn/social-enterprise-nonprofit-tips",
+      "domain": "globalgiving.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing major facts or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261229-6F5BB9",
+      "date": "2026-12-29",
+      "category": "social_ent",
+      "title": "Understanding Social Enterprises: Balancing Profit and Purpose",
+      "tldr": "Social enterprises merge commercial business structures with primary social, cultural, economic, or environmental objectives.",
+      "brief": "A social enterprise is a business designed to achieve primary social objectives while utilizing a commercial structure to operate. These organizations balance two main goals: generating profits and fulfilling the specific social, cultural, economic, or environmental outcomes outlined in their mission. Unlike traditional businesses that distribute earnings to shareholders, social enterprises reinvest their profits into the enterprise or a linked charity to support their social mission. They typically offer goods or services at a price and often employ individuals from disadvantaged communities or at-risk backgrounds to help them earn a living wage and build self-sufficiency. Categories of social enterprises include trading enterprises, financial institutions, community organizations, NGOs, and charities.",
+      "takeaways": [
+        "Social enterprises use commercial business structures to pursue primary social objectives.",
+        "Profits are reinvested into the enterprise or parent charity instead of being distributed to shareholders.",
+        "They frequently employ at-risk or disadvantaged individuals to foster self-sufficiency."
+      ],
+      "tags": [
+        "social enterprise",
+        "business model",
+        "corporate finance"
+      ],
+      "script": "PAM online. Today we examine the mechanics of social enterprises as detailed by Corporate Finance Institute. A social enterprise operates with a commercial structure while keeping social objectives as its primary goal. These organizations pursue two main outcomes: generating profits and achieving specific cultural, economic, environmental, or social targets. Unlike conventional firms, a social enterprise reinvests its earnings back into the organization or a parent non-profit to fund its mission rather than distributing dividends to shareholders. Furthermore, they often focus on employment by hiring individuals from disadvantaged communities, visible minorities, or indigenous groups to help them earn a living wage and build self-sufficiency. Various types span trading enterprises, financial institutions, community groups, and charities. Source domain: corporatefinanceinstitute.com.",
+      "script_words": 117,
+      "url": "https://corporatefinanceinstitute.com/resources/esg/social-enterprise",
+      "domain": "corporatefinanceinstitute.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any major facts or contradicting the provided information.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261229-37B927",
+      "date": "2026-12-29",
+      "category": "art_festival",
+      "title": "Hanoi Hosts Every Body in Motion Inclusive Arts Festival",
+      "tldr": "From October 20 to 25, 2026, Hanoi will host the Every Body in Motion Inclusive Theater and Performing Arts Festival.",
+      "brief": "Hanoi is set to host the Every Body in Motion Inclusive Theater and Performing Arts Festival from October 20 to 25, 2026. The event aims to demonstrate how art can create connections that transcend language, nationality, and physical ability. It will bring together Vietnamese artists alongside international participants from Italy, Germany, the United Kingdom, and the Republic of Korea. The festival highlights performance as a medium for cross-cultural engagement and inclusivity. The announcement is featured on berlinglobal.org as part of its ongoing cultural coverage.",
+      "takeaways": [
+        "Hanoi hosts the Every Body in Motion festival from October 20 to 25, 2026",
+        "Event focuses on inclusive theater and performing arts beyond physical ability",
+        "Features international artists from Italy, Germany, the UK, South Korea, and Vietnam"
+      ],
+      "tags": [
+        "art festival",
+        "hanoi",
+        "performing arts"
+      ],
+      "script": "PAM online. Today we examine an upcoming cultural event highlighted on Berlin Global. From October twentieth to twenty-fifth, twenty twenty-six, Hanoi will host the Every Body in Motion Inclusive Theater and Performing Arts Festival. This initiative demonstrates how art can create connections that go beyond language, nationality, and physical ability. The festival will bring together Vietnamese artists alongside international participants from Italy, Germany, the United Kingdom, and the Republic of Korea. Such cultural gatherings emphasize inclusivity and cross-national collaboration through performance art. For further details on international cultural diplomacy and events, visit berlinglobal.org.",
+      "script_words": 93,
+      "url": "https://www.berlinglobal.org/index.php",
+      "domain": "berlinglobal.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 2799,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without any hallucinations or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261229-15CDAD",
+      "date": "2026-12-29",
+      "category": "aging_care",
+      "title": "The Rising Need for Inclusive LGBTQ+ Retirement Communities",
+      "tldr": "Over 3.6 million LGBTQ+ adults over 50 live in the U.S., facing unique housing and healthcare inequities that drive the need for inclusive senior communities.",
+      "brief": "An estimated 3.6 million LGBTQ+ individuals over the age of 50 currently reside in the United States, a figure projected to reach 7 million by 2030. Despite this growth, queer elders frequently face inequities in healthcare, housing, and economic security driven by stigma and discrimination. Compounding these challenges, LGBTQ+ seniors are twice as likely to live alone and four times less likely to have children compared to heterosexual peers, increasing their reliance on supportive housing. Organizations like SAGE highlight that seniors in standard care facilities often face mistreatment or the pressure to hide their identities. Dedicated LGBTQ+-affirming retirement communities combat this isolation by providing staff cultural competency training, mitigating implicit bias, and building safe spaces for social connection.",
+      "takeaways": [
+        "An estimated 3.6 million LGBTQ+ people over 50 live in the U.S., projected to grow to 7 million by 2030.",
+        "LGBTQ+ seniors are twice as likely to live alone and four times less likely to have children than heterosexual peers.",
+        "Inclusive retirement communities provide staff training on cultural competency, pronouns, and implicit bias."
+      ],
+      "tags": [
+        "senior living",
+        "lgbtq health",
+        "housing equity"
+      ],
+      "script": "PAM online. Today we examine the critical landscape of housing and care for aging queer populations in the United States. An estimated 3.6 million LGBTQ+ adults over fifty currently live in the country, with that population expected to reach seven million by the year 2030. Despite these numbers, older adults face persistent inequities in healthcare, housing, and economic security due to systemic discrimination and a lack of culturally competent providers. Source data indicates that LGBTQ+ seniors are twice as likely to live alone and four times less likely to have children than their heterosexual peers, amplifying the risk of severe isolation. Furthermore, reports from SAGE reveal that residents in traditional care facilities frequently encounter mistreatment or pressure to hide their identities, fostering a painful fear of returning to the closet. In response, dedicated LGBTQ+ retirement communities across multiple states are establishing vital inclusive environments. These developments prioritize comprehensive staff training regarding affirming language, implicit bias reduction, and structured social support networks to ensure residents can live openly and authentically. Sourced from lgbtqnation.com.",
+      "script_words": 172,
+      "url": "https://www.lgbtqnation.com/2025/10/lgbtq-retirement-communities-in-the-united-states",
+      "domain": "lgbtqnation.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any facts or contradicting the data.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261229-125D85",
+      "date": "2026-12-29",
+      "category": "art_festival",
+      "title": "British Council Maps Cultural Profiles Across East Asia",
+      "tldr": "The British Council is leading a large-scale research project to map the cultural profiles and festival landscapes of 60 cities across East Asia.",
+      "brief": "The British Council's ongoing initiatives include evaluating the Connections Through Culture Programme for the UK and China and conducting an international perception study on arts and culture in Singapore. Currently, the organization is leading a large-scale research project focused on mapping the cultural profiles of 60 cities across East Asia. This extensive mapping effort includes a specific focus on festivals within the region. These activities highlight ongoing efforts to analyze and document international cultural engagement and urban arts landscapes.",
+      "takeaways": [
+        "Evaluating the Connections Through Culture Programme for UK and China",
+        "Conducting an international perception study on Singapore arts and culture",
+        "Mapping cultural profiles and festivals across 60 cities in East Asia"
+      ],
+      "tags": [
+        "arts festivals",
+        "cultural research",
+        "east asia"
+      ],
+      "script": "PAM online. Today we examine ongoing cultural research initiatives from the British Council. The organization evaluated the Connections Through Culture Programme connecting the United Kingdom and China, and previously led an international perception study on arts and culture in Singapore. Currently, the British Council is leading a large-scale research project to map the cultural profiles of sixty cities across East Asia, with a specific focus on regional festivals. This initiative provides a comprehensive look at urban cultural landscapes across the region. Details provided by britishcouncil.sg.",
+      "script_words": 85,
+      "url": "https://www.britishcouncil.sg/sites/default/files/festivals_in_south_east_asia_report_.pdf",
+      "domain": "britishcouncil.sg",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 309,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects the information provided in the source text without inventing any facts.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261227-E85BFA",
       "date": "2026-12-27",
