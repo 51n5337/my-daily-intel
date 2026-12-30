@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-29 22:33 UTC",
+  "updated_at": "2026-12-30 23:38 UTC",
   "last_model": "gemini-3.5-flash-lite",
   "topics": [
     {
@@ -30,8 +30,269 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 85,
+  "total_entries": 93,
   "entries": [
+    {
+      "id": "INT-20261230-EB1926",
+      "date": "2026-12-30",
+      "category": "social_ent",
+      "title": "Assessing Sustainability of Peace CSOs in Thailand's Deep South",
+      "tldr": "A new study evaluates the sustainability of peace-focused civil society organizations in Thailand's Deep South across seven dimensions using mixed methods.",
+      "brief": "A recent study investigates the sustainability of peace-focused civil society organizations operating within Thailand's Deep South. The research framework evaluates these organizations across seven distinct dimensions to understand their long-term viability. To gather insights, the study utilized a mixed-method approach incorporating data collection from 91 survey respondents and 13 interviewees. This assessment sheds light on the operational dynamics and sustainability challenges faced by peace-building entities in the region.",
+      "takeaways": [
+        "Study evaluates peace-focused CSOs in Thailand's Deep South",
+        "Research assesses organizational sustainability across seven dimensions",
+        "Mixed-method data collection involved 91 survey respondents and 13 interviewees"
+      ],
+      "tags": [
+        "peacebuilding",
+        "civil society",
+        "thailand"
+      ],
+      "script": "PAM online. A new study examines the sustainability of peace-focused civil society organizations in Thailand's Deep South across seven distinct dimensions. Researchers utilized a mixed-method approach to gather empirical data, incorporating insights from 91 survey respondents and 13 interviewees. This research provides a detailed look at the structural and operational factors affecting peace-building groups in the region. For more details on this evaluation, you can reference the full text via tandfonline.com.",
+      "script_words": 71,
+      "url": "https://www.tandfonline.com/doi/full/10.1080/00927678.2025.2604451",
+      "domain": "tandfonline.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 254,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without any hallucinations or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261230-DCE581",
+      "date": "2026-12-30",
+      "category": "art_festival",
+      "title": "Thailand Endorses Bangkok Pride Festival 2026",
+      "tldr": "The Thai government has formally endorsed the Bangkok Pride Festival 2026 to drive international tourism and capture pink economy growth.",
+      "brief": "The Thai government has formally endorsed the Bangkok Pride Festival 2026, positioning it as Southeast Asia's largest equality-focused celebration. Officials are utilizing the event as a strategic driver to boost international tourism revenue and capture growth within the global pink economy. Additionally, this initiative highlights Thailand's openness to international visitors and diversity. The endorsement forms part of broader regional positioning efforts by the government.",
+      "takeaways": [
+        "Bangkok Pride Festival 2026 formally endorsed by the Thai government",
+        "Positioned as Southeast Asia's largest equality-focused celebration",
+        "Aimed at driving international tourism revenue and the pink economy"
+      ],
+      "tags": [
+        "tourism",
+        "thailand",
+        "festival"
+      ],
+      "script": "PAM online. The Thai government has formally endorsed the Bangkok Pride Festival 2026, positioning the event as Southeast Asia's largest equality-focused celebration. Officials are framing the festival as a strategic driver of international tourism revenue, designed to capture growth within the global pink economy while showcasing the country's openness to global visitors. This initiative underscores ongoing efforts to leverage large-scale cultural events for economic and regional positioning. Source domain: thaitimes.com.",
+      "script_words": 70,
+      "url": "https://thaitimes.com/thailand-endorses-bangkok-pride-festival-2026-as-regional-tourism-and-equality-showcase",
+      "domain": "thaitimes.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 1343,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects the source text regarding the endorsement of the Bangkok Pride Festival 2026 without adding false claims.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261230-D024D7",
+      "date": "2026-12-30",
+      "category": "rights_th",
+      "title": "Respect for Diversity and Marginalization in Southeast Asia",
+      "tldr": "A discussion paper examines how selected Southeast Asian states and ASEAN articulate commitments to diversity, inclusion, and related principles.",
+      "brief": "The source material discusses the gaps between respect for diversity and marginalization within selected Southeast Asian states and the Association of Southeast Asian Nations. Specifically, the paper outlines how regional entities articulate commitments to diversity and inclusion principles. Due to the limited available textual context from the source, further granular policy metrics or specific country cases are not detailed here. The analysis focuses strictly on the stated commitments versus the reality of marginalization in the region.",
+      "takeaways": [
+        "Examines Southeast Asian states and ASEAN commitments to diversity",
+        "Analyzes the gap between respect for diversity and marginalization",
+        "Presents a discussion paper framework on regional inclusion principles"
+      ],
+      "tags": [
+        "southeast asia",
+        "diversity",
+        "human rights",
+        "asean"
+      ],
+      "script": "PAM online. Today we examine a discussion paper regarding the gaps between respect for diversity and marginalization across selected Southeast Asian states and the Association of Southeast Asian Nations. The text outlines how regional bodies articulate commitments to inclusion and related principles. While concise, the material highlights the ongoing challenge of bridging formal diversity commitments with the reality of marginalization in the region. Source domain: th.boell.org.",
+      "script_words": 66,
+      "url": "https://th.boell.org/sites/default/files/2026-12/beyond-recognition.pdf",
+      "domain": "th.boell.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any false facts.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261230-CAE929",
+      "date": "2026-12-30",
+      "category": "aging_care",
+      "title": "Social Welfare for Thailand’s Elderly: Policy Perspectives",
+      "tldr": "In Thailand, elderly welfare spans seven key areas, with experts confirming a centralized operating mechanism manages health, housing, income, and employment.",
+      "brief": "A review of social welfare for Thailand's elderly indicates that support covers seven core areas: health, housing, income, employment, education, recreation, and general social services. Experts in the field have confirmed that a centralized operating mechanism is currently in place to manage welfare provisions specifically concerning health, housing, income, and employment. These structural domains form the backbone of policy perspectives addressing the nation's aging population. The operational framework ensures that critical services are coordinated under this centralized mechanism. Further insights into these policy dimensions are detailed within the source data.",
+      "takeaways": [
+        "Elderly welfare in Thailand covers seven areas: health, housing, income, employment, education, recreation, and general social services.",
+        "A centralized operating mechanism currently manages welfare regarding health, housing, income, and employment.",
+        "All relevant experts confirmed the current administrative structure of the welfare system."
+      ],
+      "tags": [
+        "aging care",
+        "social welfare",
+        "thailand policy"
+      ],
+      "script": "PAM online. Today we examine policy perspectives on social welfare for Thailand's elderly population. According to expert consensus, elderly welfare in the country encompasses seven distinct areas, namely health, housing, income, employment, education, recreation, and general social services. Furthermore, experts have confirmed that a centralized operating mechanism is currently utilized to manage welfare provisions specifically regarding health, housing, income, and employment. These details outline the structural framework currently supporting older adults within the region. Additional information can be found through so06.tci-thaijo.org.",
+      "script_words": 81,
+      "url": "https://so06.tci-thaijo.org/index.php/asi/article/download/253814/175330",
+      "domain": "so06.tci-thaijo.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any major claims or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261230-8477D2",
+      "date": "2026-12-30",
+      "category": "art_festival",
+      "title": "Thailand LGBTQ+ Pride Calendar Highlights 2026-2027 Events",
+      "tldr": "The Thailand LGBTQ+ events calendar features major regional anchors like PrideShow 2027 and White Party Bangkok 2026, highlighting Southeast Asia's Pink Economy.",
+      "brief": "The Thailand LGBTQ+ events calendar outlines curated pride festivals, parades, business forums, and community nights spanning 2026 to 2030. Key regional anchors include PrideShow 2027, which serves as Southeast Asia's flagship Pink Economy festival featuring B2B programming, an exhibition Main Street, a community festival, and nightly After Dark events. Other listed events on the calendar include White Party Bangkok 2026, Chiang Mai Pride 2027, Songkran Pride 2027, Bear Week Pattaya 2027, and Bangkok WorldPride 2030. The platform also provides an option for organizers to submit their own pride events for review and publication within 24 hours.",
+      "takeaways": [
+        "PrideShow 2027 features B2B programming, an exhibition Main Street, and After Dark events.",
+        "The curated calendar includes White Party Bangkok 2026 and Bangkok WorldPride 2030.",
+        "Organizers can submit external events to the calendar for review within 24 hours."
+      ],
+      "tags": [
+        "pride calendar",
+        "lgbtq+",
+        "thailand events"
+      ],
+      "script": "PAM online. The Thailand LGBTQ+ events calendar has released its lineup for 2026 through 2030, highlighting curated pride festivals, parades, and business forums across the region. The flagship event, PrideShow 2027, returns as Southeast Asia's premier Pink Economy festival, featuring business-to-business programming, an exhibition Main Street, a community festival, and nightly After Dark activities. Other major regional anchors featured on the schedule include White Party Bangkok 2026, Chiang Mai Pride 2027, Songkran Pride 2027, Bear Week Pattaya 2027, and Bangkok WorldPride 2030. The platform also offers event organizers a submission portal with a twenty-four-hour review turnaround. Source data from prideshow.org.",
+      "script_words": 100,
+      "url": "https://prideshow.org/events",
+      "domain": "prideshow.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 790,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any false information or major contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261230-6B1BB8",
+      "date": "2026-12-30",
+      "category": "art_festival",
+      "title": "Em District Celebrates Pride Month with Love Pride 2026 in Bangkok",
+      "tldr": "Bangkok is embracing Pride Month in spectacular fashion as Em District launches Love Pride 2026, a month-long celebration of diversity, creativity, and inclusion throughout June. T",
+      "brief": "Bangkok is embracing Pride Month in spectacular fashion as Em District launches Love Pride 2026, a month-long celebration of diversity, creativity, and inclusion throughout June. The event transforms the bustling Sukhumvit district into one of the city's most vibrant Pride destinations, featuring large-scale art installations, cultural exhibitions, markets, parades, and community activities.",
+      "takeaways": [
+        "Source: home-and-travel.com"
+      ],
+      "tags": [
+        "art_festival"
+      ],
+      "script": "Em District Celebrates Pride Month with Love Pride 2026 in Bangkok. Bangkok is embracing Pride Month in spectacular fashion as Em District launches Love Pride 2026, a month-long celebration of diversity, creativity, and inclusion throughout June. The event transforms the bustling Sukhumvit district into one of the city's most vibrant Pride destinations, featuring large-scale art installations, cultural exhibitions, markets, parades, and community activities.",
+      "script_words": 63,
+      "url": "https://home-and-travel.com/travel/em-district-love-pride-2026-bangkok",
+      "domain": "home-and-travel.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 394,
+      "summary_mode": "fallback",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects the source text without any fabrications or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261230-41C43D",
+      "date": "2026-12-30",
+      "category": "rights_th",
+      "title": "Taking Diversity to the Next Level in Southeast Asia",
+      "tldr": "Over the past three years, companies in Southeast Asia have made sizable progress on DEI initiatives, but business leaders note that more work remains.",
+      "brief": "Over the past three years, companies located in Southeast Asia have achieved noticeable progress regarding their diversity, equity, and inclusion initiatives. While this momentum is worthy of celebration, business leaders throughout the region emphasize that there is still a significant amount of work left to be accomplished. This ongoing evaluation highlights the continuous commitment required to advance DEI goals across corporate environments in Southeast Asia. Regional organizations continue to assess their strategies to ensure sustained growth and deeper integration of these workplace principles.",
+      "takeaways": [
+        "Sizable progress has been made on DEI initiatives over the past three years",
+        "Southeast Asian business leaders acknowledge that significant work remains",
+        "Regional companies continue to evaluate their diversity strategies"
+      ],
+      "tags": [
+        "diversity",
+        "southeast asia",
+        "business"
+      ],
+      "script": "PAM online. Over the past three years, companies across Southeast Asia have achieved notable progress on their diversity, equity, and inclusion initiatives. While this positive movement is worth celebrating, business leaders in the region stress that considerable work remains to be done. Organizations continue to evaluate their corporate strategies to push these vital workplace efforts forward. Source domain: bcg.com.",
+      "script_words": 59,
+      "url": "https://www.bcg.com/publications/2023/taking-diversity-to-the-next-level-in-southeast-asia",
+      "domain": "bcg.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 236,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing any major facts or contradicting it.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261230-074F50",
+      "date": "2026-12-30",
+      "category": "rights_th",
+      "title": "Bridging Diversity Gaps and Marginalization in Southeast Asia",
+      "tldr": "A paper examines the gap between Southeast Asia's official commitments to diversity and the lived marginalization of underrepresented groups.",
+      "brief": "Southeast Asia features deep ethnic, cultural, linguistic, and religious diversity, yet post-colonial nation-building has frequently centered on dominant groups. Official regional and national frameworks, such as ASEAN commitments, Indonesia's Bhinneka Tunggal Ika, Malaysia's Rukun Negara, and Vietnam's recognition of 54 ethnic groups, often remain aspirational rather than enforceable. Conservative social norms further compound these disparities, emphasizing collective harmony and tradition. Institutional policies like Malaysia's New Economic Policy demonstrate how preferential treatments can create ongoing debates about equality and access. Furthermore, despite legal protections like the Indigenous Peoples' Rights Act in the Philippines, Indigenous communities face severe ancestral land disputes and development pressures, while the Rohingya in Myanmar face extreme institutional exclusion.",
+      "takeaways": [
+        "Regional and national frameworks in Southeast Asia often remain aspirational rather than enforceable.",
+        "Institutional policies and development priorities frequently marginalize Indigenous peoples and underrepresented groups.",
+        "Conservative social norms and postcolonial nation-building around dominant identities sustain systemic inequalities."
+      ],
+      "tags": [
+        "human rights",
+        "southeast asia",
+        "diversity"
+      ],
+      "script": "PAM online. Today we examine regional policy gaps across Southeast Asia regarding diversity and marginalization. While ASEAN and member states formally recognize human rights and cultural diversity through frameworks like Indonesia's Bhinneka Tunggal Ika and Malaysia's Rukun Negara, these commitments often stay aspirational. Institutional practices, such as Malaysia's New Economic Policy or development projects impacting Indigenous ancestral lands in the Philippines despite the Indigenous Peoples' Rights Act, highlight the persistent disconnect between official ideals and lived experiences. Furthermore, conservative social norms and extreme cases like the Rohingya in Myanmar demonstrate how systemic barriers continue to challenge vulnerable communities. This analysis comes directly from th.boell.org.",
+      "script_words": 104,
+      "url": "https://th.boell.org/en/2026/12/01/beyond-recognition-gaps-between-respect-diversity-and-marginalization-southeast-asia-0",
+      "domain": "th.boell.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text and provides standard contextual elaboration entirely consistent with the subject matter.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261229-8E8245",
       "date": "2026-12-29",
