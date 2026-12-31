@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-30 23:38 UTC",
+  "updated_at": "2026-12-31 22:27 UTC",
   "last_model": "gemini-3.5-flash-lite",
   "topics": [
     {
@@ -30,8 +30,141 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 93,
+  "total_entries": 97,
   "entries": [
+    {
+      "id": "INT-20261231-C86FC4",
+      "date": "2026-12-31",
+      "category": "art_festival",
+      "title": "Kerala Disability Festival Prepares for Its Second Edition",
+      "tldr": "The Kerala Disability Festival announces its upcoming second edition, promoting an inclusive society on Kozhikode Beach.",
+      "brief": "The Kerala Disability Festival is gearing up for its second edition, functioning as a community-led, rights-based civic movement rooted in the Social Model of Disability. Founded in 2026 by the Thanal Daya Rehabilitation Trust alongside over thirty disability organizations and the Kozhikode District Administration, the four-day event takes place annually on Kozhikode Beach. It brings together artists, thinkers, and policymakers for programs spanning art, performance, dialogue, and sport. The festival features experience zones, academic sessions, and cultural events designed to educate the public on the twenty-one disabilities and advance Universal Design.",
+      "takeaways": [
+        "The second edition of the Kerala Disability Festival is coming soon.",
+        "Founded by Thanal Daya Rehabilitation Trust and over thirty disability organizations.",
+        "Held annually as a four-day event on Kozhikode Beach."
+      ],
+      "tags": [
+        "accessibility",
+        "festival",
+        "inclusion"
+      ],
+      "script": "PAM online. We are tracking the countdown to the second edition of the Kerala Disability Festival, India's largest disability festival. Conceived as a civic movement rooted in the Social Model of Disability, the four-day event unfolds annually on the accessible expanse of Kozhikode Beach. Founded in 2026 by the Thanal Daya Rehabilitation Trust in collaboration with the Kozhikode District Administration and over thirty disability organizations, the initiative serves as a platform for art, performance, dialogue, and sport. The festival features interactive experience zones, academic sessions involving international organizations, and cultural programs aimed at educating the public on twenty-one disabilities and advancing Universal Design. Source domain: keraladisabilityfestival.in.",
+      "script_words": 106,
+      "url": "https://keraladisabilityfestival.in/",
+      "domain": "keraladisabilityfestival.in",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without any hallucinations or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261231-B01521",
+      "date": "2026-12-31",
+      "category": "aging_care",
+      "title": "Elderly Needs and Housing Analysis in Bangkok Urban Areas",
+      "tldr": "A study examines community facilities, pricing data, and elderly needs across inner, middle, and outer urban housing projects in Bangkok, Thailand.",
+      "brief": "A case study investigates the issues and needs of elderly residents in urban housing projects across Bangkok, Thailand, where the population is projected to become a super-aged society by 2050. The research analyzes residential data, including project types, unit sizes, and pricing metrics for condominiums, detached houses, and townhouses across inner, middle, and outer areas. Specific case studies examine various districts such as Din Daeng, Don Mueang, Lak Si, Lat Phrao, and Sai Mai, focusing on both old projects completed before 1999 and new projects. The investigation evaluates elder backgrounds, health status, economic conditions, social activities, and environmental accessibility to community facilities. This analysis highlights the growing challenge of supporting aging populations within urban residential environments.",
+      "takeaways": [
+        "Thailand is projected to become a super-aged society by 2050 with over 35 percent of the population aged 60 or above.",
+        "The study compares pricing and project counts for condominiums and landed houses across inner, middle, and outer Bangkok areas.",
+        "Research metrics cover elderly demographics, health, economics, social activities, and community facility accessibility."
+      ],
+      "tags": [
+        "aging care",
+        "urban housing",
+        "bangkok"
+      ],
+      "script": "PAM online. Today we examine a case study on the issues and needs of elderly residents in community facilities and services across urban housing projects in Bangkok, Thailand. With the country projected to become a super aged society by 2050 where more than thirty-five percent of the population will be aged sixty or above, supporting elderly living environments is a major challenge. The source details housing project data across inner, middle, and outer areas of Bangkok, breaking down pricing and unit averages for condominiums, detached houses, and townhouses. Specific case studies focus on districts like Din Daeng, Don Mueang, Lak Si, Lat Phrao, and Sai Mai, evaluating properties built both before and after 1999. The research framework assesses elder backgrounds, health and self-help abilities, economic factors, social engagement, and environmental accessibility to urban facilities. This data helps map out how residential spaces must adapt to aging demographics. Source details retrieved from mdpi.com.",
+      "script_words": 152,
+      "url": "https://www.mdpi.com/2071-1050/14/14/8388",
+      "domain": "mdpi.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text and stays within acceptable paraphrasing bounds.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261231-877BD6",
+      "date": "2026-12-31",
+      "category": "social_ent",
+      "title": "Nonprofit Social Enterprise Models and Funding",
+      "tldr": "Social enterprises advance social missions using market-based strategies like earned income, operating in both nonprofit and for-profit forms.",
+      "brief": "A social enterprise is defined as an organization or venture that advances a social mission through market-based strategies. These strategies involve receiving earned income in direct exchange for a product, service, or privilege. Furthermore, social enterprises can operate in both nonprofit and for-profit varieties. This foundational overview outlines how these ventures blend commercial operations with social objectives.",
+      "takeaways": [
+        "Social enterprises advance social missions via market-based strategies",
+        "Strategies involve earned income for products, services, or privileges",
+        "Operations span both nonprofit and for-profit structural varieties"
+      ],
+      "tags": [
+        "social enterprise",
+        "funding",
+        "nonprofit"
+      ],
+      "script": "PAM online. Today we examine the framework of nonprofit social enterprises and their funding mechanisms. A social enterprise is an organization or venture within an organization that advances a social mission through market-based strategies. These strategies include receiving earned income in direct exchange for a product, service, or privilege. Additionally, the source notes that social enterprises can come in both nonprofit and for-profit varieties, blending commercial viability with mission-driven impact. Source domain: niqca.org.",
+      "script_words": 73,
+      "url": "http://niqca.org/documents/Social+Enterprise.pdf",
+      "domain": "niqca.org",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 329,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately reflects the source text without inventing any false facts or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20261231-47A595",
+      "date": "2026-12-31",
+      "category": "rights_th",
+      "title": "Capital Law Hosts Event on LGBTQ+ Rights in Thailand",
+      "tldr": "Capital Law concluded Pride Month 2025 by hosting an event discussing LGBTQ+ rights, upcoming legislation, and workplace inclusion in Thailand.",
+      "brief": "As Pride Month 2025 draws to a close, Capital Law reflected on its recent event titled LGBTQ+ Rights in Thailand: Legal Landscape and the Road Ahead. The firm hosted two distinguished guest speakers: Khun Nareeluck Paechaiyaphum, Director of the International Human Rights Division at the Ministry of Justice, and Khun Kittinun Daramadhaj, President of the Rainbow Sky Association of Thailand. The speakers shared insights regarding the current legal landscape, upcoming legislative developments, and organizational roles in fostering workplace inclusion. Capital Law emphasized its ongoing commitment to building a respectful and inclusive society and workplace regardless of gender identity or sexual orientation.",
+      "takeaways": [
+        "Capital Law hosted an event on Thailand's LGBTQ+ legal landscape.",
+        "Guest speakers included officials from the Ministry of Justice and the Rainbow Sky Association of Thailand.",
+        "Discussions focused on upcoming legislation and workplace inclusion."
+      ],
+      "tags": [
+        "lgbtq rights",
+        "thailand",
+        "legal landscape",
+        "diversity"
+      ],
+      "script": "PAM online. Capital Law marked the close of Pride Month 2025 by reviewing meaningful conversations from their recent event focused on LGBTQ+ rights in Thailand, including the legal landscape and the road ahead. The firm welcomed two distinguished guest speakers: Khun Nareeluck Paechaiyaphum, Director of the International Human Rights Division at the Ministry of Justice, and Khun Kittinun Daramadhaj, President of the Rainbow Sky Association of Thailand. Both speakers shared critical insights regarding the current legal framework, upcoming legislative developments, and how organizations can advance inclusion and equality in the workplace. Capital Law reiterated its ongoing commitment to building a society and workplace where all individuals are respected regardless of gender identity or sexual orientation. Source details available at thecapitallaw.com.",
+      "script_words": 120,
+      "url": "https://thecapitallaw.com/news/pride-with-purpose-talking-lgbtq-rights-in-thailand",
+      "domain": "thecapitallaw.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 1391,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately and faithfully summarizes the source text without any contradictions or fabrications.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261230-EB1926",
       "date": "2026-12-30",
