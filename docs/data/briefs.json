@@ -2,7 +2,7 @@
   "schema_version": "1.1",
   "portal_title": "DAILY INTEL",
   "portal_subtitle": "Thailand Pride 2027 — Human Rights, Social Enterprise & Inclusive Care",
-  "updated_at": "2026-12-31 22:27 UTC",
+  "updated_at": "2027-01-01 22:30 UTC",
   "last_model": "gemini-3.5-flash-lite",
   "topics": [
     {
@@ -30,8 +30,140 @@
       "color": "#22d3ee"
     }
   ],
-  "total_entries": 97,
+  "total_entries": 101,
   "entries": [
+    {
+      "id": "INT-20270101-ED7510",
+      "date": "2027-01-01",
+      "category": "social_ent",
+      "title": "Analysis of PDF Structure from Finance for Sustainability Bangkok",
+      "tldr": "An examination of raw PDF stream objects and metadata structures associated with the Centre for Finance for Sustainability in Bangkok.",
+      "brief": "This analysis covers the underlying structural data of a PDF document originating from sei.org regarding the Centre for Finance for Sustainability in Bangkok. The extracted text reveals raw object definitions, cross-reference tables, and compressed stream data characteristic of PDF file architecture. Technical elements include object streams, catalog dictionaries, page settings, and filter parameters like FlateDecode. While high-level context involves regional financial alignment, the available source payload exclusively exposes low-level document formatting and stream objects. This technical view provides a look at the raw binary layout supporting the document.",
+      "takeaways": [
+        "Raw PDF document structure including cross-reference tables and object catalogs",
+        "Utilization of FlateDecode compression filters across various object streams",
+        "Explicit page layout settings and media box dimensions defined within object dictionaries"
+      ],
+      "tags": [
+        "pdf",
+        "data structure",
+        "sei.org"
+      ],
+      "script": "PAM online. Today we examine the raw structural composition of a document sourced from sei.org concerning the Centre for Finance for Sustainability in Bangkok. Instead of narrative prose, the extracted payload presents low-level PDF syntax, including linearized object identifiers, cross-reference tables, and catalog dictionaries. Key technical markers include compressed object streams processed via FlateDecode filters, along with explicitly defined page layouts, crop boxes, and font resource dictionaries. This technical peek highlights the raw binary architecture underpinning the document storage format. Source domain: sei.org.",
+      "script_words": 83,
+      "url": "https://sei.org/wp-content/uploads/2022/04/cfsb-executive-summary.pdf",
+      "domain": "sei.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately describes the technical nature of the provided source text, which consists primarily of raw PDF structure and metadata alongside the initial executive summary text.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20270101-2C19FA",
+      "date": "2027-01-01",
+      "category": "social_ent",
+      "title": "CIMB Thai and CIMB Foundation Launch Community Link",
+      "tldr": "CIMB Thai bank and the CIMB Foundation have launched Community Link to sustainably develop local communities and underprivileged individuals across Thailand.",
+      "brief": "CIMB Thai bank and the CIMB Foundation have joined forces to introduce Community Link, a major initiative aimed at providing sustainable support and development for local communities and socially underprivileged populations in Thailand. Under this project, bank branches nationwide serve as central entities to collaborate directly with local groups. This corporate social responsibility effort leverages the bank's regional presence to foster community growth. The initiative reflects CIMB's active role as a member of the broader Southeast Asian region.",
+      "takeaways": [
+        "Launched by CIMB Thai bank and CIMB Foundation",
+        "Aims to sustainably develop local communities and underprivileged groups",
+        "Utilizes nationwide bank branches as central collaboration entities"
+      ],
+      "tags": [
+        "corporate social responsibility",
+        "community development",
+        "cimb thai"
+      ],
+      "script": "PAM online. CIMB Thai bank and the CIMB Foundation have joined forces to launch Community Link, a major corporate social responsibility initiative designed to support and develop local communities and socially underprivileged individuals across Thailand in a sustainable manner. The core concept of the project is for bank branches nationwide to act as central hubs, collaborating directly with local populations. This effort leverages the bank's regional footprint to drive grassroots development and aid vulnerable groups. Source domain: cimbthai.com.",
+      "script_words": 78,
+      "url": "https://www.cimbthai.com/en/personal/corporate-social-responsibility.html",
+      "domain": "cimbthai.com",
+      "engine": "ddgs",
+      "extract_method": "snippet_only",
+      "article_chars": 395,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without any hallucinations or contradictions.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20270101-2374FA",
+      "date": "2027-01-01",
+      "category": "rights_th",
+      "title": "Thailand’s Path to LGBTQ+ Equality and Remaining Gaps",
+      "tldr": "A systematic review traces Thailand's path to LGBTQIA+ equality, highlighting the 2024 marriage-equality law and critical gaps in legal recognition.",
+      "brief": "A systematic review covering January 2011 to April 2024 examines Thailand's progress toward LGBTQIA+ equality, culminating in the landmark 2024 marriage-equality law, which includes adoption provisions. While cultural acceptance and public support are broad, formal legal protections previously lagged, and critical gaps remain. These include the absence of comprehensive Legal Gender Recognition and nationwide anti-discrimination legislation, which disproportionately affect transgender people. A national survey of 1,290 LGBTQIA+ adults revealed high rates of lifetime suicidal ideation and attempts, heavily influenced by stigma. Civil society advocacy and popular media continue to play vital roles in visibility and agenda-setting.",
+      "takeaways": [
+        "The 2024 marriage-equality law includes crucial adoption provisions.",
+        "Critical gaps remain, including the lack of Legal Gender Recognition and anti-discrimination laws.",
+        "A national survey reported 16.8% lifetime suicide attempts and 50.7% lifetime suicidal ideation among LGBTQIA+ adults."
+      ],
+      "tags": [
+        "lgbtq",
+        "thailand",
+        "rights"
+      ],
+      "script": "PAM online. A comprehensive systematic review spanning from January 2011 to April 2024 traces Thailand's evolution toward LGBTQIA+ equality. The study highlights the landmark 2024 marriage-equality law, complete with adoption provisions, which positions the nation as a regional leader. However, critical gaps persist, most notably the lack of comprehensive Legal Gender Recognition and nationwide anti-discrimination legislation. These gaps correlate with severe challenges, particularly for transgender individuals, as evidenced by a national survey of 1,290 LGBTQIA+ adults reporting high rates of lifetime suicidal ideation and suicide attempts linked to gender-based stigma. While popular media and civil society advocacy drive high social visibility, achieving durable equality will require inclusive education, strategic communication, and structural legal reforms. Source domain: sc01.tci-thaijo.org.",
+      "script_words": 117,
+      "url": "https://sc01.tci-thaijo.org/index.php/tureview/article/view/241102",
+      "domain": "sc01.tci-thaijo.org",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 5,
+        "reason": "The generated brief accurately summarizes the source text without inventing or misrepresenting any facts.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
+    {
+      "id": "INT-20270101-08A2A4",
+      "date": "2027-01-01",
+      "category": "rights_th",
+      "title": "LGBTQ+ Travel in Thailand: Laws, Pride Events and Safety",
+      "tldr": "Thailand offers marriage equality for same-sex couples since January 2025 and active promotion of LGBTQ+ tourism, though legal gender recognition is still pending.",
+      "brief": "Thailand maintains a welcoming environment for LGBTQ+ travelers with major scenes across Bangkok, Pattaya, Phuket, and Chiang Mai. Under the Marriage Equality Act effective January 23, 2025, same-sex couples can legally marry at any district office, though foreign couples must navigate embassy paperwork and visa timelines. While major cities and resort areas are relaxed and trans women are highly visible in public life, rural areas remain more conservative. Pride season generally runs from late May to the end of June. Visitors are advised to follow standard public etiquette, temple dress codes, and normal nightlife safety precautions.",
+      "takeaways": [
+        "Same-sex marriage has been legal via district office registration since January 23, 2025.",
+        "There is currently no legal gender recognition allowing trans people to alter ID document sex markers.",
+        "Pride season runs from late May through the end of June across key hubs like Bangkok."
+      ],
+      "tags": [
+        "rights",
+        "travel",
+        "thailand"
+      ],
+      "script": "PAM online. Today we examine the latest guidance on LGBTQ plus travel and legal frameworks in Thailand. Thailand has solidified its reputation as an inclusive destination, highlighted by the Marriage Equality Act which has permitted same-sex couples to register marriages at district offices since January twenty third, twenty twenty five. Foreign couples can utilize this process, though they require embassy freedom to marry documents and must account for visa exemption limits. While urban centers and major tourist hubs like Bangkok and Phuket feature vibrant scenes and prominent trans visibility, rural areas remain more conservative and legal gender recognition for trans individuals is not yet established. Pride season runs from late May to the end of June, and visitors are encouraged to respect local cultural norms, temple dress codes, and standard nightlife safety precautions. Source details provided by blogger-thailand.com.",
+      "script_words": 138,
+      "url": "https://blogger-thailand.com/article/lgbtq-travel-in-thailand-laws-pride-events-safety-and-health",
+      "domain": "blogger-thailand.com",
+      "engine": "ddgs",
+      "extract_method": "direct_http",
+      "article_chars": 3500,
+      "summary_mode": "ollama",
+      "delulu_check": {
+        "verdict": "PASS",
+        "score": 4,
+        "reason": "The brief accurately summarizes the source text with minor safe extrapolations consistent with the topic.",
+        "judge_model": "gemini-3.5-flash-lite",
+        "deterministic_pass": true
+      }
+    },
     {
       "id": "INT-20261231-C86FC4",
       "date": "2026-12-31",
